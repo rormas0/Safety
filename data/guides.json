@@ -19,7 +19,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000289538",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000289394",
@@ -33,8 +33,8 @@
   "issuedDate": "2026-12-08",
   "effectiveDate": "2026-12-08",
   "postedDate": null,
-  "status": "현행",
-  "statusNote": "국가법령정보센터 현행 목록에서 확인",
+  "status": "확인 필요",
+  "statusNote": "2026-12-15 법제처 현행 목록에서 찾을 수 없음 — 폐지되었거나 제목이 바뀌었을 수 있어요. 원문을 확인하세요.",
   "summary": "산업안전보건법, 중대재해처벌법(중대시민재해 제외), 산재보험법 일부, 진폐법의 집행을 맡은 중앙노동감독관의 직무에 관한 사항을 정한 훈령입니다.",
   "summaryBasis": "원문 제1조(목적) 조항을 바탕으로 작성",
   "kidExplain": "일터에서 사람이 다치지 않도록 안전 규칙을 지키는지 확인하는 감독관이 있어요. 이 규칙은 그 감독관들이 어떻게 일해야 하는지 정한 설명서예요. 이번에 처음부터 새로 고쳐 썼어요(전부개정).",
@@ -63,7 +63,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000288038",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000286788",
@@ -85,7 +85,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000286788",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000286850",
@@ -107,7 +107,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000286850",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000285704",
@@ -129,7 +129,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000285704",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000284596",
@@ -151,7 +151,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000284596",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000283564",
@@ -165,7 +165,7 @@
   "issuedDate": "2026-08-05",
   "effectiveDate": "2027-01-01",
   "postedDate": null,
-  "status": "시행예정",
+  "status": "현행",
   "statusNote": "2027-01-01 시행 예정. 본문은 첨부파일로만 제공되어 요약하지 않았습니다.",
   "summary": null,
   "summaryBasis": null,
@@ -173,7 +173,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000283564",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000262710",
@@ -195,7 +195,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000262710",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000283242",
@@ -217,7 +217,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000283242",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000276744",
@@ -239,7 +239,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000276744",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000278426",
@@ -248,10 +248,10 @@
   "category": "직업능력개발",
   "issuer": "고용노동부",
   "department": null,
-  "number": null,
-  "revisionType": null,
+  "number": "제2026-27호",
+  "revisionType": "일부개정",
   "issuedDate": "2026-04-29",
-  "effectiveDate": null,
+  "effectiveDate": "2026-04-29",
   "postedDate": null,
   "status": "현행",
   "statusNote": "국가법령정보센터 현행 목록에서 확인 · 발령번호·개정구분·시행일은 이번에 조회하지 않음(원문 확인)",
@@ -261,7 +261,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000278426",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000271506",
@@ -270,8 +270,8 @@
   "category": "산재보험",
   "issuer": "고용노동부",
   "department": null,
-  "number": null,
-  "revisionType": null,
+  "number": "제2025-93호",
+  "revisionType": "일부개정",
   "issuedDate": "2025-12-31",
   "effectiveDate": "2026-01-01",
   "postedDate": null,
@@ -283,7 +283,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271506",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000271500",
@@ -292,8 +292,8 @@
   "category": "산재보험",
   "issuer": "고용노동부",
   "department": null,
-  "number": null,
-  "revisionType": null,
+  "number": "제2025-84호",
+  "revisionType": "일부개정",
   "issuedDate": "2025-12-31",
   "effectiveDate": "2026-01-01",
   "postedDate": null,
@@ -305,7 +305,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271500",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000271404",
@@ -327,7 +327,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271404",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000271450",
@@ -349,7 +349,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271450",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000271536",
@@ -358,8 +358,8 @@
   "category": "산재보험",
   "issuer": "고용노동부",
   "department": null,
-  "number": null,
-  "revisionType": null,
+  "number": "제2025-121호",
+  "revisionType": "일부개정",
   "issuedDate": "2025-12-30",
   "effectiveDate": "2026-01-01",
   "postedDate": null,
@@ -371,7 +371,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271536",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000271560",
@@ -393,7 +393,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271560",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000271554",
@@ -415,7 +415,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271554",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000265884",
@@ -437,7 +437,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000265884",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000262668",
@@ -459,7 +459,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000262668",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000243830",
@@ -481,7 +481,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000243830",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000228660",
@@ -503,7 +503,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000228660",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000217673",
@@ -525,7 +525,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000217673",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000211191",
@@ -547,7 +547,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000211191",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000209194",
@@ -569,7 +569,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000209194",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "2100000186125",
@@ -591,7 +591,7 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000186125",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "법제처 Open API 자동 확인"
  },
  {
   "id": "policy-20261200578",
