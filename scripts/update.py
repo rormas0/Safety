@@ -34,14 +34,20 @@ def call(path, **params):
     params = {"OC": os.environ["LAW_OC"], "type": "JSON", **params}
     url = f"{BASE}/{path}?{urllib.parse.urlencode(params)}"
     req = urllib.request.Request(url, headers=UA)
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            body = r.read().decode("utf-8", "replace")
-    except urllib.error.HTTPError as e:
-        raise ApiError(f"HTTP {e.code} ({path}) — 인증값·등록 IP를 확인하세요") from e
-    except urllib.error.URLError as e:
-        raise ApiError(f"접속 실패 ({path}): {e.reason}") from e
-    time.sleep(0.4)  # 서버에 부담을 주지 않도록 천천히
+    body = None
+    for attempt, wait in enumerate((0, 10, 30, 60)):  # 일시적인 접속 실패는 기다렸다가 다시 시도
+        time.sleep(wait)
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                body = r.read().decode("utf-8", "replace")
+            break
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or attempt == 3:
+                raise ApiError(f"HTTP {e.code} ({path}) — 인증값·등록 IP·승인 상태를 확인하세요") from e
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            if attempt == 3:
+                raise ApiError(f"접속 실패 ({path}): {getattr(e, 'reason', e)}") from e
+    time.sleep(1.0)  # 서버에 부담을 주지 않도록 천천히
     try:
         return json.loads(body)
     except json.JSONDecodeError:
