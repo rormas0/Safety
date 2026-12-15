@@ -81,7 +81,7 @@ Windows PowerShell은 `$env:LAW_OC="내인증값"; python scripts/update.py` 처
 
 ## 쉬운 설명 고치기
 
-`data/kid.json`에서 `"sa|36"`(산안법 제36조)처럼 `법|조문번호` 항목을 찾아 `kid` 문장을 고칩니다.
+`data/kid.json`에서 `"sa|36"`(산안법 제36조), `"ksr|22"`(안전보건규칙 제22조)처럼 `법|조문번호` 항목을 찾아 `kid` 문장을 고칩니다.
 원문이 바뀐 뒤라면 `hash`를 현재 원문 기준으로 맞춰야 경고가 사라집니다.
 
 ```bash
