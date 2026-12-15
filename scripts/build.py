@@ -4,7 +4,7 @@ import sys
 
 from common import ROOT, load, save, thash, today
 
-LAW_STYLE = {"sa": "", "jc": "jc", "jcr": "jc"}
+LAW_STYLE = {"sa": "", "sar": "", "sas": "", "ksr": "ks", "jc": "jc", "jcr": "jc"}
 
 
 def fmt(d):
@@ -14,7 +14,13 @@ def fmt(d):
 def law_meta(key, law):
     n_art, n_ann = len(law["articles"]), len(law.get("annexes", []))
     base = f"{law['kind']} · 공포 {fmt(law.get('promulgated'))} · 시행 {fmt(law.get('effective'))} (현행)"
-    if n_ann:
+    if not n_art:
+        warn = "아직 법제처 API에서 본문을 받아 오지 않았어요. 다음 자동 갱신 때 채워집니다."
+    elif law.get("annexMode") == "auto":
+        warn = (f"본문 {n_art}개 조문과 별표 {n_ann}개를 법제처 Open API로 자동으로 받아 옵니다(부칙·서식 제외). "
+                "별표는 API 글을 그대로 옮겨 표가 깨질 수 있으니 ‘원문 별표 보기’로 확인하세요. "
+                "쉬운 설명은 자주 찾는 조문에만 있어요.")
+    elif n_ann:
         warn = (f"본문 {n_art}개 조문과 별표 {n_ann}개를 수록했습니다(부칙 제외). 별표는 원문 별표 파일에서 옮겼고, "
                 "표로 된 별표는 줄글로 풀어 썼습니다. 표 모양 그대로 보려면 ‘원문 별표 보기’를 이용하세요.")
     else:
@@ -39,10 +45,10 @@ def main():
                 rec = dict(a, law=key)
                 k = kid.get(f"{key}|{a['no']}")
                 rec["kid"] = k["kid"] if k else None
-                if k and k.get("hash") != thash(a["text"]):
+                if k and k.get("hash") and k["hash"] != thash(a["text"]):
                     rec["kidStale"] = a.get("changedAt") or law.get("checkedAt") or "최근"
                     review.append(f"{law['short']} {a['no']} — 원문 변경, 쉬운 설명 재검토")
-                if not k:
+                if not k and not law.get("kidPartial"):
                     review.append(f"{law['short']} {a['no']} — 쉬운 설명 없음")
                 if a.get("outdatedAt"):
                     rec["textOutdated"] = a["outdatedAt"]

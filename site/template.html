@@ -168,6 +168,8 @@ mark{background:#ffe066;color:#0b0b0b;border-radius:3px;padding:0 2px}
 .lab{margin:0 0 6px;font-weight:700;font-size:14px}.lab small{font-weight:500;opacity:.75;margin-left:4px}
 .tl{border:0;background:none;color:var(--emk);cursor:pointer;padding:4px 0;text-align:left;font:inherit;min-height:32px}
 .tl:hover{text-decoration:underline}
+.tocbox summary{cursor:pointer;font-weight:700;padding:8px 0;min-height:44px}
+.art.ks{border-left-color:#f2a900}
 </style>
 <main>
  <div class="wrap">
@@ -324,12 +326,14 @@ function card(d){
  </article>`;
 }
 const LAWS=SD.lawsMeta;
-const SUGG={all:['중대재해','위험성평가','작업중지','도급','최저임금','체불'],guide:['위험성평가','최저임금','체불','육아휴직','직업능력개발','산재보험료'],sa:['작업중지','위험성평가','안전보건교육','도급','폭염','산업안전보건관리비','양벌'],jc:['직업성 질병','급성중독','열사병','경영책임자','중대산업재해','안전보건관리체계','반기 1회','5명 미만']};
-const TABS=[['all','전체'],['guide','고용노동부 지침'],['sa','산업안전보건법'],['jc','중대재해처벌법']];
+const SUGG={all:['중대재해','위험성평가','작업중지','도급','최저임금','체불'],guide:['위험성평가','최저임금','체불','육아휴직','직업능력개발','산재보험료'],sa:['작업중지','위험성평가','안전관리자','안전보건교육','중대재해','도급','휴게시설','양벌'],jc:['직업성 질병','급성중독','열사병','경영책임자','중대산업재해','안전보건관리체계','반기 1회','5명 미만'],ksr:['통로','추락','안전난간','작업발판','사다리','밀폐공간','폭염','지게차','보호구','정리정돈']};
+const TABS=[['all','전체'],['guide','고용노동부 지침'],['sa','산업안전보건법'],['ksr','안전보건규칙'],['jc','중대재해처벌법']];
+const GROUP={sa:['sa','sar','sas'],ksr:['ksr'],jc:['jc','jcr']};
+const ALLK=Object.keys(GROUP).flatMap(t=>GROUP[t]);
 const ART={};for(const k in SD.laws)ART[k]=SD.laws[k].articles.concat(SD.laws[k].annexes);
 const jo=no=>no.startsWith('별표')?'[별표 '+no.slice(2)+']':'제'+no.replace('의','조의')+(no.includes('의')?'':'조');
 const match=(a,q)=>q.every(w=>(a.title+' '+(a.kid||'')+' '+(a.text||'')).toLowerCase().includes(w));
-const lawUrl=(k,no)=>no.startsWith('별표')?'https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsNm='+encodeURIComponent(LAWS[k].name)+'&bylNo='+String(no.slice(2)).padStart(4,'0')+'&bylBrNo=00&bylCls=BE&bylEfYdYn=Y':'https://www.law.go.kr/'+encodeURI('법령/'+LAWS[k].name.replace(/ /g,'')+'/'+jo(no));
+const lawUrl=(k,no)=>no.startsWith('별표')?'https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsNm='+encodeURIComponent(LAWS[k].name)+'&bylNo='+no.slice(2).split('의')[0].padStart(4,'0')+'&bylBrNo='+(no.split('의')[1]||'0').padStart(2,'0')+'&bylCls=BE&bylEfYdYn=Y':'https://www.law.go.kr/'+encodeURI('법령/'+LAWS[k].name.replace(/ /g,'')+'/'+jo(no));
 let tab='all';
 const hl=(s,q)=>{let h=esc(s);q.forEach(w=>{const e=esc(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');h=h.replace(new RegExp(e,'gi'),m=>'<mark>'+m+'</mark>')});return h};
 function artCard(a,q){
@@ -340,24 +344,26 @@ function artCard(a,q){
  return `<article class="art ${L.cls}"><h3>${esc(L.short)} ${jo(a.no)} (${esc(a.title)})${a.ch?`<small>${esc(a.ch)}</small>`:''}</h3>
  <div class="two">
   <div class="easy"><p class="lab">🧒 쉽게 말하면 <small>12살 눈높이 · 참고용</small></p>${a.kidStale?`<p class="stale">⚠ 원문이 ${esc(a.kidStale)}에 바뀐 것이 확인됐어요. 아래 쉬운 설명은 바뀌기 전 원문을 기준으로 쓴 것이라 다시 확인이 필요해요. 오른쪽 원문을 기준으로 보세요.</p>`:''}<p>${a.kid?hl(a.kid,q):'쉬운 설명이 아직 없어요(새로 생기거나 바뀐 조문). 오른쪽 원문을 함께 읽어 보세요.'}</p><p class="think">💭 원문과 비교해 보세요: 쉬운 설명에서 빠진 조건(“다만…”, “대통령령으로 정하는…”)이 있는지 찾아보면 정확히 이해할 수 있어요.</p></div>
-  <div class="orig"><p class="lab">📜 원문 <small>${esc(L.name)}</small></p>${a.textOutdated?`<p class="stale">⚠ ${esc(a.textOutdated)}에 이 별표가 바뀐 것이 확인됐어요. 아래는 바뀌기 전 내용이에요. 최신 내용은 ‘원문 별표 보기’에서 확인하세요.</p>`:''}${orig}</div>
+  <div class="orig"><p class="lab">📜 원문 <small>${esc(L.name)}</small></p>${a.autoText?`<p class="stale">ℹ 법제처 API 글을 그대로 옮긴 별표예요. 표가 깨져 보일 수 있으니 ‘원문 별표 보기’에서 확인하세요.</p>`:''}${a.textOutdated?`<p class="stale">⚠ ${esc(a.textOutdated)}에 이 별표가 바뀐 것이 확인됐어요. 아래는 바뀌기 전 내용이에요. 최신 내용은 ‘원문 별표 보기’에서 확인하세요.</p>`:''}${orig}</div>
  </div>
  <div class="acts" style="margin-top:8px">${hits.length?`<button type="button" class="btn s" data-f="${id}">조문 전체 보기</button>`:''}<a class="btn s" href="${lawUrl(a.law,a.no)}" target="_blank" rel="noopener">${a.no.startsWith('별표')?'원문 별표 보기 ↗':'국가법령정보센터 원문 ↗'}</a></div></article>`;
 }
-function lawBlock(k,q){
+function lawBlock(k,q,openToc=true){
  const L=LAWS[k];
+ if(!ART[k].length)return `<div class="sec"><h2>${esc(L.name)}</h2></div><div class="hint">${esc(L.warn)}</div>`;
  const list=q.length?ART[k].filter(a=>match(a,q)):ART[k];
- const head=`<div class="sec"><h2>${L.name}</h2><span>${q.length?`검색 결과 ${list.length}개 조문`:`${L.meta}`}</span></div>`;
+ const head=`<div class="sec"><h2>${esc(L.name)}</h2><span>${q.length?`검색 결과 ${list.length}개`:`${esc(L.meta)}`}</span></div>`;
  const info=`<div class="lawinfo">${q.length?esc(L.meta)+' · ':''}${esc(L.warn)} 출처: 법제처 국가법령정보센터, 확인일 ${esc(L.checkedAt)}.</div>`;
- if(!q.length&&k==='sa'){
-  return head+info+`<div class="hint">검색창에 낱말을 넣으면 해당 조문을 찾아 <b>쉬운 설명</b>과 <b>원문</b>을 나란히 꺼내 보여 드려요. 아래 목차에서 조문 제목을 눌러도 바로 볼 수 있어요.</div><ul class="toc">${ART.sa.map((a,i)=>(i===0||a.ch!==ART.sa[i-1].ch?`<li class="ch">${esc(a.ch)}</li>`:'')+`<li><button type="button" class="tl" data-a="${a.no}">${jo(a.no)} ${esc(a.title)}</button></li>`).join('')}</ul>`;
+ if(!q.length&&ART[k].length>40){
+  const arts=ART[k];
+  return head+`<details class="tocbox"${openToc?' open':''}><summary>${esc(L.short)} 목차 열기·닫기 (${arts.length}개)</summary>`+info+`<div class="hint">검색창에 낱말을 넣으면 해당 조문을 찾아 <b>쉬운 설명</b>과 <b>원문</b>을 나란히 꺼내 보여 드려요. 아래 목차에서 제목을 눌러도 바로 볼 수 있어요. 🧒 표시는 쉬운 설명이 있는 조문이에요.</div><ul class="toc">${arts.map((a,i)=>(a.ch&&(i===0||a.ch!==arts[i-1].ch)?`<li class="ch">${esc(a.ch)}</li>`:'')+`<li><button type="button" class="tl" data-a="${k}|${esc(a.no)}">${jo(a.no)} ${esc(a.title)}${a.kid?' 🧒':''}</button></li>`).join('')}</ul></details>`;
  }
- return head+info+(list.length?`<div class="arts">${list.map(a=>artCard(a,q)).join('')}</div>`:`<div class="hint">“${esc(q.join(' '))}”이(가) 들어간 조문이 없습니다. 다른 낱말로 찾거나 <a href="https://www.law.go.kr" target="_blank" rel="noopener">국가법령정보센터</a>에서 확인하세요.</div>`);
+ return head+info+(list.length?`<div class="arts">${list.slice(0,80).map(a=>artCard(a,q)).join('')}</div>${list.length>80?`<div class="hint">결과가 많아 80개까지만 보여요. 낱말을 더 넣어 좁혀 보세요.</div>`:''}`:`<div class="hint">“${esc(q.join(' '))}”이(가) 들어간 조문이 없습니다. 다른 낱말로 찾거나 <a href="https://www.law.go.kr" target="_blank" rel="noopener">국가법령정보센터</a>에서 확인하세요.</div>`);
 }
 function tabsUI(){
  const q=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
- const n={guide:null,sa:null,jc:null};
- if(q.length){n.sa=ART.sa.filter(a=>match(a,q)).length;n.jc=ART.jc.concat(ART.jcr).filter(a=>match(a,q)).length}
+ const n={};
+ if(q.length)for(const t in GROUP)n[t]=GROUP[t].reduce((s,k)=>s+ART[k].filter(a=>match(a,q)).length,0);
  $('tabs').innerHTML=TABS.map(([k,l])=>`<button type="button" role="tab" class="tab" data-t="${k}" aria-selected="${k===tab}">${l}${n[k]!=null?` <small>${n[k]}</small>`:''}</button>`).join('');
  $('sugg').innerHTML='추천 검색어 '+SUGG[tab].map(s=>`<button type="button" class="sg" data-s="${esc(s)}">${esc(s)}</button>`).join('');
  $('cats').style.display=$('docHead').style.display=$('list').style.display=(tab==='all'||tab==='guide')?'':'none';
@@ -366,7 +372,7 @@ function tabsUI(){
 function render(){
  const q=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
  tabsUI();
- $('lawOut').innerHTML=tab==='sa'?lawBlock('sa',q):tab==='jc'?lawBlock('jc',q)+lawBlock('jcr',q):tab==='all'?(q.length?(['sa','jc','jcr'].filter(k=>ART[k].some(a=>match(a,q))).map(k=>lawBlock(k,q)).join('')||`<div class="hint">“${esc(q.join(' '))}”이(가) 들어간 법 조문은 없습니다. 아래 지침 문서 결과를 확인하세요.</div>`):`<div class="hint"><b>산업안전보건법·중대재해처벌법 조문도 함께 검색됩니다.</b> 위 추천 검색어를 누르거나 낱말을 입력하면, 지침 문서와 함께 해당 조문 부분을 꺼내 보여 드려요.</div>`):'';
+ $('lawOut').innerHTML=GROUP[tab]?GROUP[tab].map((k,i)=>lawBlock(k,q,i===0)).join(''):tab==='all'?(q.length?(ALLK.filter(k=>ART[k].some(a=>match(a,q))).map(k=>lawBlock(k,q)).join('')||`<div class="hint">“${esc(q.join(' '))}”이(가) 들어간 법 조문은 없습니다. 아래 지침 문서 결과를 확인하세요.</div>`):`<div class="hint"><b>산업안전보건법·시행령·시행규칙, 안전보건규칙, 중대재해처벌법·시행령 조문도 함께 검색됩니다.</b> 위 추천 검색어를 누르거나 낱말을 입력하면, 지침 문서와 함께 해당 조문 부분을 꺼내 보여 드려요.</div>`):'';
  const t=$('fType').value,s=$('fStat').value,o=$('fSort').value;
  let r=all().filter(d=>(cat==='전체'||d.category===cat)&&(!t||d.docType===t)&&(!s||d.status===s)&&q.every(w=>[d.title,d.summary,d.number,d.department,d.kidExplain,d.category,d.docType].join(' ').toLowerCase().includes(w)));
  r.sort(o==='title'?(a,b)=>a.title.localeCompare(b.title,'ko'):o==='old'?(a,b)=>key(a).localeCompare(key(b)):(a,b)=>key(b).localeCompare(key(a)));
@@ -382,7 +388,7 @@ $('q').addEventListener('input',()=>{shown=60;render()});
 $('cats').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;chips();render()});
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;render()});
 $('sugg').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;$('q').value=b.dataset.s;render();try{$('lawOut').scrollIntoView({block:'start'})}catch(_){}});
-$('lawOut').addEventListener('click',e=>{const a=e.target.closest('[data-a]');if(a){const art=ART.sa.find(x=>x.no===a.dataset.a);$('lawOut').innerHTML=`<div class="acts" style="margin-bottom:10px"><button type="button" class="btn s" data-back="1">← 산안법 목차로</button></div><div class="arts">${artCard(art,[])}</div>`;try{$('lawOut').scrollIntoView({block:'start'})}catch(_){}return}
+$('lawOut').addEventListener('click',e=>{const a=e.target.closest('[data-a]');if(a){const [ak,an]=a.dataset.a.split('|');const art=ART[ak].find(x=>x.no===an);$('lawOut').innerHTML=`<div class="acts" style="margin-bottom:10px"><button type="button" class="btn s" data-back="1">← 목차로</button></div><div class="arts">${artCard(art,[])}</div>`;try{$('lawOut').scrollIntoView({block:'start'})}catch(_){}return}
  if(e.target.closest('[data-back]')){render();return}
  const t=e.target.closest('[data-s]');if(t){$('q').value=t.dataset.s;render();try{$('lawOut').scrollIntoView({block:'start'})}catch(_){}return}
  const f=e.target.closest('[data-f]');if(f){const el=document.getElementById('f-'+f.dataset.f);const o=el.classList.toggle('open');f.textContent=o?'조문 접기':'조문 전체 보기';return}

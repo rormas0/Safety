@@ -101,14 +101,18 @@ def article_text(u):
 def parse_law(j):
     root = j.get("법령") or j
     info = root.get("기본정보", {})
-    arts, ch = [], None
+    arts, ch, pyeon, jang = [], None, None, None
     for u in as_list((root.get("조문") or {}).get("조문단위")):
         kind = u.get("조문여부")
         body = text_of(u.get("조문내용"))
         if kind == "전문":
-            m = re.match(r"^(제\d+장\s*.+?)$", body.split("\n")[0].strip())
-            if m:
-                ch = re.sub(r"\s+", " ", m.group(1))
+            first = re.sub(r"\s+", " ", body.split("\n")[0].strip()) if body else ""
+            first = re.sub(r"\s*<[^>]*>\s*$", "", first)  # 끝의 <개정 …> 표시 제거
+            if re.match(r"^제\d+편", first):
+                pyeon, jang = first, None
+            elif re.match(r"^제\d+장", first):
+                jang = first
+            ch = " · ".join(x for x in (pyeon, jang) if x) or ch
             continue
         no = str(int(u.get("조문번호")))
         br = str(u.get("조문가지번호") or "").strip()
@@ -118,7 +122,7 @@ def parse_law(j):
         if ch:
             rec["ch"] = ch
         arts.append(rec)
-    annex = {}
+    annex, annex_full = {}, []
     for b in as_list((root.get("별표") or {}).get("별표단위")):
         if (b.get("별표구분") or "별표") != "별표":
             continue
@@ -127,11 +131,13 @@ def parse_law(j):
         if br and br not in ("0", "00"):
             n += "의" + str(int(br))
         annex["별표" + n] = thash(text_of(b.get("별표내용"))) + "|" + norm(text_of(b.get("별표제목")))[:60]
+        annex_full.append({"no": "별표" + n, "title": text_of(b.get("별표제목")), "text": text_of(b.get("별표내용"))})
     return {
         "promulgated": ymd(info.get("공포일자")),
         "effective": ymd(info.get("시행일자")),
         "articles": arts,
         "annexHashes": annex,
+        "annexFull": annex_full,
     }
 
 
@@ -142,6 +148,7 @@ def update_laws(laws, kid, log):
         if not new["articles"]:
             raise ApiError(f"{law['name']}: 조문을 하나도 읽지 못했습니다(응답 형식 확인 필요)")
         same_version = (new["promulgated"], new["effective"]) == (law.get("promulgated"), law.get("effective"))
+        first_time = not law["articles"]  # 새로 추가한 법령: 처음 받은 본문을 기준으로 삼는다
         old = {a["no"]: a for a in law["articles"]}
         merged, changed = [], 0
         for a in new["articles"]:
@@ -150,7 +157,7 @@ def update_laws(laws, kid, log):
                 a["text"] = o["text"]  # 같은 내용이면 기존 줄바꿈 유지
                 if o.get("changedAt"):
                     a["changedAt"] = o["changedAt"]
-            elif same_version and not law.get("apiBaseline"):
+            elif first_time or (same_version and not law.get("apiBaseline")):
                 # 처음 API로 받을 때: 같은 판(공포일·시행일 동일)이면 글자 모양 차이일 뿐이므로
                 # 바뀜으로 보지 않고, 쉬운 설명 기준 해시도 새 글에 맞춘다.
                 k = f"{key}|{a['no']}"
@@ -160,7 +167,16 @@ def update_laws(laws, kid, log):
                 a["changedAt"] = t
                 changed += 1
             merged.append(a)
-        # 별표: 본문은 사람이 옮긴 것을 유지하고, 바뀌었는지만 감시한다
+        # 쉬운 설명을 원문보다 먼저 써 둔 경우(hash 없음): 지금 원문을 기준으로 삼는다
+        for a in merged:
+            k = kid.get(f"{key}|{a['no']}")
+            if k and not k.get("hash"):
+                k["hash"] = thash(a["text"])
+        if law.get("annexMode") == "auto":
+            # 별표를 API 글 그대로 싣는다(표가 깨질 수 있어 화면에 안내가 붙는다)
+            law["annexes"] = [dict(x, autoText=True) for x in new["annexFull"] if x["title"]]
+            law["annexHashes"] = new["annexHashes"]
+        # 사람이 옮긴 별표: 본문은 유지하고, 바뀌었는지만 감시한다
         stored = law.setdefault("annexHashes", {})
         for an in law.get("annexes", []):
             h = new["annexHashes"].get(an["no"])
