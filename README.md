@@ -65,7 +65,7 @@ GitHub Actions가 **매일 한국 시간 오전 6시 17분**에 아래 순서로
 ### 4. 첫 실행
 
 **Actions → 법제처 데이터 자동 갱신 및 사이트 배포 → Run workflow**
-끝나면 `https://rormas0.github.io/safety/` 에서 사이트가 열립니다.
+끝나면 `https://rormas0.github.io/Safety/` 에서 사이트가 열립니다.
 
 ## 내 컴퓨터에서 갱신하기 (선택)
 
