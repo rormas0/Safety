@@ -246,6 +246,7 @@ def update_guides(guides, auto, log):
     t = today()
     rows = fetch_admrul(log)
     by_title = {norm(r.get("행정규칙명")): r for r in rows}
+    by_rule = {str(r.get("행정규칙ID")): r for r in rows if r.get("행정규칙ID")}
     # 고용노동부 현행 행정규칙은 수백 건이다. 너무 적게 왔다면 응답이 잘렸을 수 있으므로
     # 목록에 없다는 이유로 '폐지 가능'이라고 표시하지 않는다.
     trust_missing = len(rows) >= MIN_TRUSTED_ROWS
@@ -257,6 +258,20 @@ def update_guides(guides, auto, log):
             continue  # 게시판 수동 등록 자료는 API 대상이 아님
         curated_titles.add(norm(d["title"]))
         r = by_title.get(norm(d["title"])) or find_by_title(d["title"], log)
+        if r and r.get("행정규칙ID"):
+            d["ruleId"] = str(r.get("행정규칙ID"))
+        if not r and d.get("ruleId") in by_rule:
+            # 같은 규칙(행정규칙ID)의 다른 판이 목록에 있다
+            rr = by_rule[d["ruleId"]]
+            curated_titles.add(norm(rr.get("행정규칙명")))
+            if (ymd(rr.get("발령일자")) or "") <= (d.get("issuedDate") or ""):
+                # 목록 쪽이 더 옛날 판: 목록 반영이 늦은 것으로 보고 우리 판을 유지
+                d["status"] = "현행"
+                d["statusNote"] = (f"{t} 확인: 법제처 목록에는 아직 이전 판(‘{rr.get('행정규칙명')}’, "
+                                   f"{ymd(rr.get('발령일자'))})이 현행으로 남아 있어요. 최신 판은 원문 링크에서 확인하세요.")
+                d["collectedAt"] = t
+                continue
+            r = rr  # 목록 쪽이 더 새 판이면 그 판으로 갱신
         if not r and (d.get("effectiveDate") or "") > t:
             continue  # 아직 시행 전인 규칙은 현행 목록에 없을 수 있다
         if not r and not trust_missing:

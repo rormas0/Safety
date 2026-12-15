@@ -19,7 +19,8 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000289538",
   "collectedAt": "2026-12-15",
-  "method": "법제처 Open API 자동 확인"
+  "method": "법제처 Open API 자동 확인",
+  "ruleId": "22064"
  },
  {
   "id": "2100000289394",
@@ -41,7 +42,8 @@
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000289394",
   "collectedAt": "2026-12-15",
-  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)"
+  "method": "국가법령정보센터 행정규칙 조회 (현행 목록·본문 확인)",
+  "ruleId": "22072"
  },
  {
   "id": "2100000288038",
