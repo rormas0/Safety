@@ -192,16 +192,19 @@ def category(title):
     return "고용·노동정책"
 
 
-def find_by_title(title):
+def find_by_title(title, log):
     """전체 목록에 없을 때 제목으로 한 번 더 찾는다(목록 색인이 늦게 반영되는 경우 대비)."""
     try:
         j = call("lawSearch.do", target="admrul", query=title, nw="1", display="20")
     except ApiError:
         return None
     root = next((v for v in j.values() if isinstance(v, dict)), j)
-    for r in as_list(root.get("admrul")):
-        if isinstance(r, dict) and (r.get("행정규칙명") or "").strip() == title and "고용노동부" in (r.get("소관부처명") or ""):
+    cands = [r for r in as_list(root.get("admrul")) if isinstance(r, dict)]
+    for r in cands:
+        if norm(r.get("행정규칙명")) == norm(title):
             return r
+    log.append(f"제목 재검색 실패 '{title}': 받은 결과 " +
+               "; ".join(f"{r.get('행정규칙명')}({r.get('소관부처명')},{r.get('현행연혁구분')})" for r in cands[:5]))
     return None
 
 
@@ -236,7 +239,7 @@ def fetch_admrul(log):
 def update_guides(guides, auto, log):
     t = today()
     rows = fetch_admrul(log)
-    by_title = {(r.get("행정규칙명") or "").strip(): r for r in rows}
+    by_title = {norm(r.get("행정규칙명")): r for r in rows}
     # 고용노동부 현행 행정규칙은 수백 건이다. 너무 적게 왔다면 응답이 잘렸을 수 있으므로
     # 목록에 없다는 이유로 '폐지 가능'이라고 표시하지 않는다.
     trust_missing = len(rows) >= MIN_TRUSTED_ROWS
@@ -246,8 +249,8 @@ def update_guides(guides, auto, log):
     for d in guides:
         if not str(d.get("sourceName", "")).startswith("법제처"):
             continue  # 게시판 수동 등록 자료는 API 대상이 아님
-        curated_titles.add(d["title"])
-        r = by_title.get(d["title"]) or find_by_title(d["title"])
+        curated_titles.add(norm(d["title"]))
+        r = by_title.get(norm(d["title"])) or find_by_title(d["title"], log)
         if not r and (d.get("effectiveDate") or "") > t:
             continue  # 아직 시행 전인 규칙은 현행 목록에 없을 수 있다
         if not r and not trust_missing:
@@ -273,9 +276,10 @@ def update_guides(guides, auto, log):
         )
         d["status"] = "현행"  # 시행일이 미래면 build.py가 '시행예정'으로 바꾼다
     new_auto = []
-    for title, r in by_title.items():
-        if title in curated_titles:
+    for key, r in by_title.items():
+        if key in curated_titles:
             continue
+        title = (r.get("행정규칙명") or "").strip()
         seq = str(r.get("행정규칙일련번호"))
         new_auto.append({
             "id": seq,
