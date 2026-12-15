@@ -66,13 +66,18 @@ def lines_of(x):
     return out
 
 
+def text_of(x):
+    """문자열 또는 (중첩) 목록으로 오는 값을 여러 줄 문자열로."""
+    return "\n".join(lines_of(x)).strip()
+
+
 ART_HEAD = re.compile(r"^제\d+조(의\d+)?\s*(\([^)]*\))?\s*")
 
 
 def article_text(u):
     """조문단위 하나를 사이트에서 쓰는 줄글로 만든다."""
     out = []
-    head = (u.get("조문내용") or "").strip()
+    head = text_of(u.get("조문내용"))
     head = ART_HEAD.sub("", head, count=1).strip()
     if head:
         out.append(head)
@@ -93,7 +98,7 @@ def parse_law(j):
     arts, ch = [], None
     for u in as_list((root.get("조문") or {}).get("조문단위")):
         kind = u.get("조문여부")
-        body = (u.get("조문내용") or "").strip()
+        body = text_of(u.get("조문내용"))
         if kind == "전문":
             m = re.match(r"^(제\d+장\s*.+?)$", body.split("\n")[0].strip())
             if m:
@@ -103,7 +108,7 @@ def parse_law(j):
         br = str(u.get("조문가지번호") or "").strip()
         if br and br not in ("0", "00"):
             no += "의" + str(int(br))
-        rec = {"no": no, "title": (u.get("조문제목") or "").strip(), "text": article_text(u)}
+        rec = {"no": no, "title": text_of(u.get("조문제목")), "text": article_text(u)}
         if ch:
             rec["ch"] = ch
         arts.append(rec)
@@ -115,7 +120,7 @@ def parse_law(j):
         br = str(b.get("별표가지번호") or "").strip()
         if br and br not in ("0", "00"):
             n += "의" + str(int(br))
-        annex["별표" + n] = thash(b.get("별표내용") or "") + "|" + norm(b.get("별표제목") or "")[:60]
+        annex["별표" + n] = thash(text_of(b.get("별표내용"))) + "|" + norm(text_of(b.get("별표제목")))[:60]
     return {
         "promulgated": ymd(info.get("공포일자")),
         "effective": ymd(info.get("시행일자")),
@@ -290,14 +295,14 @@ def main():
         update_laws(laws, kid, log)
         save("laws.json", laws)
         save("kid.json", kid)
-    except ApiError as e:
-        errors.append(f"법령 갱신 실패: {e}")
+    except Exception as e:  # 형식이 예상과 달라도 사이트 배포는 계속한다
+        errors.append(f"법령 갱신 실패: {type(e).__name__}: {e}")
     try:
         update_guides(guides, auto, log)
         save("guides.json", guides)
         save("admrul_auto.json", auto)
-    except ApiError as e:
-        errors.append(f"행정규칙 갱신 실패: {e}")
+    except Exception as e:
+        errors.append(f"행정규칙 갱신 실패: {type(e).__name__}: {e}")
     state["status"] = "ok" if not errors else ("partial" if log else "error")
     state["message"] = " / ".join(errors) if errors else "정상 갱신"
     for line in log + errors:

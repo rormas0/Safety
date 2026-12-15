@@ -31,7 +31,6 @@ jobs:
           python-version: "3.12"
 
       - name: 법제처 Open API로 갱신 (LAW_OC 가 없으면 건너뜀)
-        if: github.event_name != 'push'
         env:
           LAW_OC: ${{ secrets.LAW_OC }}
         run: python scripts/update.py
