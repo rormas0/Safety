@@ -1,0 +1,59 @@
+name: 법제처 데이터 자동 갱신 및 사이트 배포
+
+on:
+  schedule:
+    - cron: "17 21 * * *"   # 매일 한국 시간 06:17 (UTC 21:17)
+  workflow_dispatch:         # Actions 탭에서 직접 실행
+  push:
+    branches: [main]
+    paths: ["data/**", "scripts/**", "site/**", ".github/workflows/**"]
+
+permissions:
+  contents: write   # 갱신된 data/ 와 public/ 을 저장소에 다시 기록
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-site
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 법제처 Open API로 갱신 (LAW_OC 가 없으면 건너뜀)
+        if: github.event_name != 'push'
+        env:
+          LAW_OC: ${{ secrets.LAW_OC }}
+        run: python scripts/update.py
+
+      - name: 사이트 만들기
+        run: python scripts/build.py
+
+      - name: 바뀐 데이터 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data public
+          if git diff --cached --quiet; then
+            echo "바뀐 내용 없음"
+          else
+            git commit -m "자동 갱신: $(TZ=Asia/Seoul date +%Y-%m-%d)"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deploy
+        uses: actions/deploy-pages@v4
