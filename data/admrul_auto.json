@@ -4,7 +4,7 @@
   {
    "id": "2100000289540",
    "title": "전문기관의 지정 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -27,7 +27,7 @@
   {
    "id": "2100000289296",
    "title": "고용노동부와 그 소속기관 위임전결규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -50,7 +50,7 @@
   {
    "id": "2100000289304",
    "title": "고용노동부 공무원 행동강령",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -73,7 +73,7 @@
   {
    "id": "2100000288784",
    "title": "고용노동부 공무원 정원배정표",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -96,7 +96,7 @@
   {
    "id": "2100000288826",
    "title": "명예산업안전감독관 운영규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -119,7 +119,7 @@
   {
    "id": "2100000288716",
    "title": "출산전후휴가 급여등 상한액 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -142,7 +142,7 @@
   {
    "id": "2100000288698",
    "title": "고용행정데이터 제공 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -165,7 +165,7 @@
   {
    "id": "2100000288706",
    "title": "고용노동부 인사혁신규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -188,7 +188,7 @@
   {
    "id": "2100000288592",
    "title": "산업안전보건업무 수수료",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -211,7 +211,7 @@
   {
    "id": "2100000267786",
    "title": "석면해체작업감리인 기준",
-   "docType": "환경부고시,고용노동부고시,국토교통부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -234,7 +234,7 @@
   {
    "id": "2100000288620",
    "title": "국가인적자원개발컨소시엄운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -257,7 +257,7 @@
   {
    "id": "2100000288484",
    "title": "고용위기 선제대응지역 지정 고시(경상북도 포항시, 충청남도 서산시)",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -280,7 +280,7 @@
   {
    "id": "2100000288106",
    "title": "직업상담원 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -303,7 +303,7 @@
   {
    "id": "2100000287094",
    "title": "조기재취업 수당 지급제외 대상에 해당하는 임금액 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -326,7 +326,7 @@
   {
    "id": "2100000287134",
    "title": "민간직업상담원 보수의 지급기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -349,7 +349,7 @@
   {
    "id": "2100000286408",
    "title": "자율기구 안전보건격차개선과 설치 및 운영에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -372,7 +372,7 @@
   {
    "id": "2100000286406",
    "title": "자율기구 산업전환일자리지원단 설치 및 운영에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -395,7 +395,7 @@
   {
    "id": "2100000286848",
    "title": "노동감독관 수사규칙",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -418,7 +418,7 @@
   {
    "id": "2100000285516",
    "title": "노동절 포상규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -441,7 +441,7 @@
   {
    "id": "2100000284960",
    "title": "개인형퇴직연금제도로의 이전 예외사유 해당금액 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -464,7 +464,7 @@
   {
    "id": "2100000284126",
    "title": "실업인정 및 재취업지원규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -487,7 +487,7 @@
   {
    "id": "2100000284688",
    "title": "고용노동부 민원 처리 담당자 보호 및 지원에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -510,7 +510,7 @@
   {
    "id": "2100000284282",
    "title": "고용위기 선제대응지역 지정 고시(전남광주통합특별시 여수시)",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -533,7 +533,7 @@
   {
    "id": "2100000284280",
    "title": "고용위기 선제대응지역 지정 고시(충청남도 당진시)",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -556,7 +556,7 @@
   {
    "id": "2100000284284",
    "title": "도산등사실인정 및 확인업무 처리규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -579,7 +579,7 @@
   {
    "id": "2100000284238",
    "title": "체불청산지원 사업주 특별융자 심사 업무 처리규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -602,7 +602,7 @@
   {
    "id": "2100000283468",
    "title": "고용위기 선제대응지역의 지정기준 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -625,7 +625,7 @@
   {
    "id": "2100000283182",
    "title": "근로자 신용보증지원사업 관리·운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -648,7 +648,7 @@
   {
    "id": "2100000283222",
    "title": "근로복지사업 운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -671,7 +671,7 @@
   {
    "id": "2100000283188",
    "title": "장애인 취업지원 업무처리 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -694,7 +694,7 @@
   {
    "id": "2100000282670",
    "title": "2027년 적용 최저임금안 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -717,7 +717,7 @@
   {
    "id": "2100000282096",
    "title": "고용위기 선제대응지역 지정 고시(울산광역시 남구)",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -740,7 +740,7 @@
   {
    "id": "2100000282148",
    "title": "고용노동부 성희롱·성폭력·스토킹 예방 및 2차 피해 방지 지침",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -763,7 +763,7 @@
   {
    "id": "2100000282098",
    "title": "고용위기 선제대응지역 지정 고시(인천광역시 제물포구)",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -786,7 +786,7 @@
   {
    "id": "2100000281780",
    "title": "고용노동분야 국고보조사업 관리규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -809,7 +809,7 @@
   {
    "id": "2100000281642",
    "title": "고용센터 및 고용관련 부서 운영 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -832,7 +832,7 @@
   {
    "id": "2100000281720",
    "title": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -855,7 +855,7 @@
   {
    "id": "2100000280884",
    "title": "개정노조법현장지원단 설치 및 운영에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -878,7 +878,7 @@
   {
    "id": "2100000281718",
    "title": "중복된 장애의 합산 판정 기준 및 중증장애인 확인 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -901,7 +901,7 @@
   {
    "id": "2100000281066",
    "title": "안전검사 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -924,7 +924,7 @@
   {
    "id": "2100000281068",
    "title": "안전검사 절차에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -947,7 +947,7 @@
   {
    "id": "2100000280870",
    "title": "작업장 공기질 한국산업표준(KS)",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -970,7 +970,7 @@
   {
    "id": "2100000280678",
    "title": "(고용노동부) 예산집행심의회 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -993,7 +993,7 @@
   {
    "id": "2100000280690",
    "title": "소득확정이 어려운 직종의 노무제공자에 대한 고용보험 산정의 기초가 되는 보수액 및 기초일액 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1016,7 +1016,7 @@
   {
    "id": "2100000280710",
    "title": "노무제공자의 보수액에서 제외하는 필요경비",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1039,7 +1039,7 @@
   {
    "id": "2100000280688",
    "title": "노무제공자의 기준보수 및 보수액에서 제외하는 필요경비 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1062,7 +1062,7 @@
   {
    "id": "2100000280530",
    "title": "지역실업자직업훈련 실시규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1085,7 +1085,7 @@
   {
    "id": "2100000280196",
    "title": "고용노동부 당직 및 비상근무규칙",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1108,7 +1108,7 @@
   {
    "id": "2100000279938",
    "title": "고령자 고용안정지원금 지급 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1131,7 +1131,7 @@
   {
    "id": "2100000280176",
    "title": "고용노동부고객상담센터 기본운영규정",
-   "docType": "고용노동부고객상담센터훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1154,7 +1154,7 @@
   {
    "id": "2100000280084",
    "title": "고용노동부보통고충심사위원회운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1177,7 +1177,7 @@
   {
    "id": "2100000280158",
    "title": "재해원인조사 및 재해조사보고서 운영에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1200,7 +1200,7 @@
   {
    "id": "2100000280036",
    "title": "국민취업지원제도 운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1223,7 +1223,7 @@
   {
    "id": "2100000279988",
    "title": "임금피크제 지원금액 등 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1246,7 +1246,7 @@
   {
    "id": "2100000279468",
    "title": "고용노동부 공무직근로자 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1269,7 +1269,7 @@
   {
    "id": "2100000279470",
    "title": "고용노동부 기간제근로자 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1292,7 +1292,7 @@
   {
    "id": "2100000279080",
    "title": "고용형태별근로실태조사의 한국표준직업분류 대분류 2 직업 종사자의 근로소득 상위 100분의 25에 해당하는 금액 공고",
-   "docType": "고용노동부공고",
+   "docType": "공고",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1315,7 +1315,7 @@
   {
    "id": "2100000279010",
    "title": "고용유지지원금 신청 및 지급에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1338,7 +1338,7 @@
   {
    "id": "2100000279096",
    "title": "직업능력개발훈련 교·강사의 보수교육에 관한 운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1361,7 +1361,7 @@
   {
    "id": "2100000279098",
    "title": "직업훈련 생계비 대부 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1384,7 +1384,7 @@
   {
    "id": "2100000279150",
    "title": "국민내일배움카드 운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1407,7 +1407,7 @@
   {
    "id": "2100000279012",
    "title": "현장 실무인재 양성을 위한 직업능력개발훈련 운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1430,7 +1430,7 @@
   {
    "id": "2100000278626",
    "title": "특별고용지원 업종의 지정기준 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1453,7 +1453,7 @@
   {
    "id": "2100000278624",
    "title": "고용위기지역의 지정기준 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1476,7 +1476,7 @@
   {
    "id": "2100000278288",
    "title": "지정직업훈련시설의 인력, 시설·장비 요건 등에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1499,7 +1499,7 @@
   {
    "id": "2100000278320",
    "title": "화학물질의 분류·표시 및 물질안전보건자료에 관한 기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1522,7 +1522,7 @@
   {
    "id": "2100000278318",
    "title": "신규화학물질의 유해성·위험성 조사 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1545,7 +1545,7 @@
   {
    "id": "2100000278036",
    "title": "고용위기 선제대응지역 지정 고시(인천광역시 동구)",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1568,7 +1568,7 @@
   {
    "id": "2100000276762",
    "title": "직업능력개발훈련의 직종별 훈련기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1591,7 +1591,7 @@
   {
    "id": "2100000276798",
    "title": "고용노동부 양성평등위원회 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1614,7 +1614,7 @@
   {
    "id": "2100000276904",
    "title": "공동근로복지기금 지원사업 운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1637,7 +1637,7 @@
   {
    "id": "2100000276484",
    "title": "인적자원개발위원회의 구성 및 운영에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1660,7 +1660,7 @@
   {
    "id": "2100000275766",
    "title": "산업안전보건 연구개발사업 관리 등에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1683,7 +1683,7 @@
   {
    "id": "2100000275474",
    "title": "공공기관의 안전활동 수준평가에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1706,7 +1706,7 @@
   {
    "id": "2100000275476",
    "title": "산업안전지도사 및 산업보건지도사 시험위원회 구성·운영 등에 관한 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1729,7 +1729,7 @@
   {
    "id": "2100000275022",
    "title": "단체교섭 판단지원 위원회 설치·운영 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1752,7 +1752,7 @@
   {
    "id": "2100000275360",
    "title": "뇌혈관 질병 또는 심장 질병 및 근골격계 질병의 업무상 질병 인정 여부 결정에 필요한 사항",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1775,7 +1775,7 @@
   {
    "id": "2100000274698",
    "title": "고용위기 선제대응지역 지정 고시(전라남도 광양시)",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1798,7 +1798,7 @@
   {
    "id": "2100000274310",
    "title": "고용영향평가 대행기관 지정 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1821,7 +1821,7 @@
   {
    "id": "2100000274268",
    "title": "고용노동부고객상담센터 위임전결규정",
-   "docType": "고용노동부고객상담센터훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1844,7 +1844,7 @@
   {
    "id": "2100000274060",
    "title": "고용노동부 현장실무전문가 인증 및 지원제도 운영 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1867,7 +1867,7 @@
   {
    "id": "2200000108401",
    "title": "고 김충현 사망사고 재발방지를 위한 발전산업 고용안전 협의체 설치 및 운영에 관한 규정",
-   "docType": "국무총리훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1890,7 +1890,7 @@
   {
    "id": "2200000108399",
    "title": "고 김용균 사망사고 진상규명과 재발방지를 위한 석탄화력발전소 특별노동안전조사위원회 설치 및 운영에 관한 규정",
-   "docType": "국무총리훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1913,7 +1913,7 @@
   {
    "id": "2100000272392",
    "title": "민간단체 고용평등상담실 운영지원규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1936,7 +1936,7 @@
   {
    "id": "2100000272198",
    "title": "고용노동부 소관 국고보조사업 위임사무 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1959,7 +1959,7 @@
   {
    "id": "2100000271980",
    "title": "고용노동부 소관 재난관리책임기관 지정 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -1982,7 +1982,7 @@
   {
    "id": "2100000272074",
    "title": "고용노동부 중앙사고수습본부 구성 및 운영 등에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2005,7 +2005,7 @@
   {
    "id": "2100000271060",
    "title": "이주비 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2028,7 +2028,7 @@
   {
    "id": "2100000271046",
    "title": "직업능력개발수당 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2051,7 +2051,7 @@
   {
    "id": "2100000271052",
    "title": "구직급여 수급자 중 직업능력개발 훈련지시 우선 고려대상자 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2074,7 +2074,7 @@
   {
    "id": "2100000271062",
    "title": "직업능력개발 훈련 거부 등에 따른 구직급여 지급 정지기간 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2097,7 +2097,7 @@
   {
    "id": "2100000271072",
    "title": "광역구직활동비 중 숙박료 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2120,7 +2120,7 @@
   {
    "id": "2100000271054",
    "title": "기준기간 연장사유 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2143,7 +2143,7 @@
   {
    "id": "2100000271076",
    "title": "훈련지시대상 훈련과정 및 직종 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2166,7 +2166,7 @@
   {
    "id": "2100000271042",
    "title": "개별연장급여 지급을 위한 임금 및 재산기준 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2189,7 +2189,7 @@
   {
    "id": "2100000270738",
    "title": "육아휴직 결원보충 활성화를 위한 고용노동부와 그 소속기관에 두는 별도정원 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2212,7 +2212,7 @@
   {
    "id": "2100000271224",
    "title": "중소기업퇴직연금기금제도 지원 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2235,7 +2235,7 @@
   {
    "id": "2100000271056",
    "title": "개별연장급여 수급요건 중 학업중인 사람에 대한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2258,7 +2258,7 @@
   {
    "id": "2100000271044",
    "title": "예술인의 실업인정대상기간 중 발생한 1일 평균소득에서 제외하는 금액 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2281,7 +2281,7 @@
   {
    "id": "2100000271070",
    "title": "노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서  제외하는 금액 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2304,7 +2304,7 @@
   {
    "id": "2100000271522",
    "title": "임금채권보장법 사업주 부담금비율 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2327,7 +2327,7 @@
   {
    "id": "2100000271504",
    "title": "통상근로계수",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2350,7 +2350,7 @@
   {
    "id": "2100000271262",
    "title": "장애인 고용부담금의 부담기초액",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2373,7 +2373,7 @@
   {
    "id": "2100000271492",
    "title": "직업재활급여 상한금액",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2396,7 +2396,7 @@
   {
    "id": "2100000271490",
    "title": "중·소기업 사업주에 대한 산재보험료 및 보험급여 산정의 기초가 되는 보수액 및 평균임금",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산재보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2419,7 +2419,7 @@
   {
    "id": "2100000271486",
    "title": "전체 근로자의 임금 평균액의 증감률 및 소비자물가 변동률",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2442,7 +2442,7 @@
   {
    "id": "2100000271468",
    "title": "산업재해보상보험법에 따른 간병료 지급기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산재보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2465,7 +2465,7 @@
   {
    "id": "2100000271494",
    "title": "진폐고시임금",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산재보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2488,7 +2488,7 @@
   {
    "id": "2100000271462",
    "title": "노무제공자 최저 휴업급여 보장액",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2511,7 +2511,7 @@
   {
    "id": "2100000271412",
    "title": "진폐업무 처리규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "산재보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2534,7 +2534,7 @@
   {
    "id": "2100000271474",
    "title": "소득확인이 어려운 직종의 노무제공자에 대한 산재보험료 및 보험급여 산정의 기초가 되는 월 보수액 및 평균보수 등",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산재보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2557,7 +2557,7 @@
   {
    "id": "2100000271402",
    "title": "무급가족종사자에 대한 산재보험료 및 보험급여 산정의 기초가 되는 보수액 및 평균임금",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산재보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2580,7 +2580,7 @@
   {
    "id": "2100000271454",
    "title": "노무제공자 직종별 산재보험료율",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산재보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2603,7 +2603,7 @@
   {
    "id": "2100000271480",
    "title": "장례비 최고·최저 금액",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2626,7 +2626,7 @@
   {
    "id": "2100000271538",
    "title": "건설사업자가 아닌 자가 시공하는 건설공사의 총공사금액 산정방법에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2649,7 +2649,7 @@
   {
    "id": "2100000271410",
    "title": "근로자 건강진단 실시기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2672,7 +2672,7 @@
   {
    "id": "2100000271556",
    "title": "건설공사의 노무비율 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2695,7 +2695,7 @@
   {
    "id": "2100000271636",
    "title": "예술인 출산전후급여등 상한액 및 하한액 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2718,7 +2718,7 @@
   {
    "id": "2100000271640",
    "title": "예술인의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2741,7 +2741,7 @@
   {
    "id": "2100000272184",
    "title": "안전인증대상기계등이 아닌 유해·위험기계등의 안전인증 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2764,7 +2764,7 @@
   {
    "id": "2100000271558",
    "title": "벌목업의 노무비율",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2787,7 +2787,7 @@
   {
    "id": "2100000271642",
    "title": "노무제공자의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2810,7 +2810,7 @@
   {
    "id": "2100000271532",
    "title": "근로자의 기준보수 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2833,7 +2833,7 @@
   {
    "id": "2100000271718",
    "title": "(고용노동부) 제3종시설물 지정 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2856,7 +2856,7 @@
   {
    "id": "2100000271638",
    "title": "노무제공자 출산전후급여등 상한액 및 하한액 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2879,7 +2879,7 @@
   {
    "id": "2100000272052",
    "title": "일학습병행 운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2902,7 +2902,7 @@
   {
    "id": "2100000270816",
    "title": "업무추진실적 평가규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2925,7 +2925,7 @@
   {
    "id": "2100000270818",
    "title": "고용노동부 소관 기타공공기관 경영평가에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2948,7 +2948,7 @@
   {
    "id": "2100000270166",
    "title": "고용노동관계법 위반자에 대한 과태료 부과·징수업무에 관한 예규",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2971,7 +2971,7 @@
   {
    "id": "2100000271296",
    "title": "가사근로자 사회보험료 지원에 관한 고시",
-   "docType": "고용노동부고시,보건복지부고시",
+   "docType": "고시",
    "category": "고용보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -2994,7 +2994,7 @@
   {
    "id": "2100000269798",
    "title": "국가직무능력표준 개발·개선 및 폐지 등에 관한 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3017,7 +3017,7 @@
   {
    "id": "2100000269800",
    "title": "국가직무능력표준 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3040,7 +3040,7 @@
   {
    "id": "2100000268994",
    "title": "콘크리트공사 표준안전 작업지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3063,7 +3063,7 @@
   {
    "id": "2100000269024",
    "title": "안전보건교육규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3086,7 +3086,7 @@
   {
    "id": "2100000268144",
    "title": "고용노동부 보안업무규정 시행세칙",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3109,7 +3109,7 @@
   {
    "id": "2100000272440",
    "title": "일학습병행 외부평가 응시 및 자격증 발급수수료",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3132,7 +3132,7 @@
   {
    "id": "2100000267750",
    "title": "업종별 고용허가제 고용업무 대행기관",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3155,7 +3155,7 @@
   {
    "id": "2100000267678",
    "title": "한국폴리텍대학 경북권(포항·영주 캠퍼스) 임대형 민간투자사업 시설사업기본계획 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3178,7 +3178,7 @@
   {
    "id": "2100000267662",
    "title": "한국폴리텍대학 충청권(바이오·청주 캠퍼스) 임대형 민간투자사업 시설사업기본계획 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3201,7 +3201,7 @@
   {
    "id": "2100000267216",
    "title": "장애인 고용의무 불이행 명단공표제도 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3224,7 +3224,7 @@
   {
    "id": "2100000267680",
    "title": "한국폴리텍대학 경남권(울산캠퍼스) 임대형 민간투자사업 시설사업기본계획 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3247,7 +3247,7 @@
   {
    "id": "2100000265422",
    "title": "한국폴리텍대학 강릉·익산·제주 캠퍼스 임대형 민간투자사업 지정취소",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3270,7 +3270,7 @@
   {
    "id": "2100000266762",
    "title": "고용노동부통계관리규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3293,7 +3293,7 @@
   {
    "id": "2100000265886",
    "title": "상습체불사업주 결정을 위한 월보수액 산정방법 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3316,7 +3316,7 @@
   {
    "id": "2100000266054",
    "title": "고용노동부 정책자문위원회 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3339,7 +3339,7 @@
   {
    "id": "2100000265936",
    "title": "가공·변형된 석면함유가능물질의 석면허용기준",
-   "docType": "환경부고시,고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3362,7 +3362,7 @@
   {
    "id": "2100000264056",
    "title": "직장어린이집 등 설치·운영 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3385,7 +3385,7 @@
   {
    "id": "2100000264060",
    "title": "직장어린이집 보육교사 등 인건비 및 우선지원 대상기업 운영비 지원에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3408,7 +3408,7 @@
   {
    "id": "2100000262610",
    "title": "벌목 표준안전 작업지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3431,7 +3431,7 @@
   {
    "id": "2100000262392",
    "title": "국가별·업종별 취업교육기관 지정 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3454,7 +3454,7 @@
   {
    "id": "2100000262340",
    "title": "고용노동부 정보공개에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3477,7 +3477,7 @@
   {
    "id": "2100000267914",
    "title": "(고용노동부) 4대 사회보험 민원서류 접수 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3500,7 +3500,7 @@
   {
    "id": "2100000261092",
    "title": "고용보험 가입대상인 고유번호증 보유 자영업자 사업 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3523,7 +3523,7 @@
   {
    "id": "2100000261282",
    "title": "일학습병행 직종 및 직종별 교육훈련기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3546,7 +3546,7 @@
   {
    "id": "2100000260378",
    "title": "장애인고용장려금 지급기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3569,7 +3569,7 @@
   {
    "id": "2100000259936",
    "title": "청사 임대차 계약에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3592,7 +3592,7 @@
   {
    "id": "2100000259798",
    "title": "공정안전보고서의 제출·심사·확인 및 이행상태평가 등에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3615,7 +3615,7 @@
   {
    "id": "2200000107259",
    "title": "중대재해 감축 로드맵 이행 추진단의 설치 및 운영에 관한 규정",
-   "docType": "국무총리훈령",
+   "docType": "훈령",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3638,7 +3638,7 @@
   {
    "id": "2100000258478",
    "title": "고용유지조치에 대한 특별 지원 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3661,7 +3661,7 @@
   {
    "id": "2100000258120",
    "title": "사업주의 재취업지원서비스 제공에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3684,7 +3684,7 @@
   {
    "id": "2100000257476",
    "title": "특별연장근로 건강보호조치",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3707,7 +3707,7 @@
   {
    "id": "2100000256134",
    "title": "사업 또는 사업장 변경자에 대한 재입국 취업 제한의 특례 인정기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3730,7 +3730,7 @@
   {
    "id": "2100000254546",
    "title": "건설업 산업안전보건관리비 계상 및 사용기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3753,7 +3753,7 @@
   {
    "id": "2100000255588",
    "title": "장애인 표준사업장에 대한 지원규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3776,7 +3776,7 @@
   {
    "id": "2100000253172",
    "title": "산업전환 고용안정 업무 전담기관의 지정 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3799,7 +3799,7 @@
   {
    "id": "2100000252674",
    "title": "고용노동부 감사규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3822,7 +3822,7 @@
   {
    "id": "2100000252368",
    "title": "고용안정사업 지원금 부정수급 방지업무 처리규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3845,7 +3845,7 @@
   {
    "id": "2100000252378",
    "title": "근로자파견사업 허가관리규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3868,7 +3868,7 @@
   {
    "id": "2100000252780",
    "title": "직장 내 장애인 인식개선 교육 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3891,7 +3891,7 @@
   {
    "id": "2100000253016",
    "title": "건설업에서 근로자 수 확인이 곤란한 장애인 고용의무 사업주의 공사실적액",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3914,7 +3914,7 @@
   {
    "id": "2100000253014",
    "title": "연계고용에 따른 부담금 감면기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3937,7 +3937,7 @@
   {
    "id": "2100000252270",
    "title": "사업주 및 장애인 등에 대한 융자·지원규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3960,7 +3960,7 @@
   {
    "id": "2100000252360",
    "title": "학생연구자에 대한 산재보험료 및 보험급여 산정의 기초가 되는 보수액 및 평균임금",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산재보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -3983,7 +3983,7 @@
   {
    "id": "2100000252096",
    "title": "고용보험료의 지원 대상 및 지원 수준 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4006,7 +4006,7 @@
   {
    "id": "2100000252144",
    "title": "보험사무대행지원금 지급기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4029,7 +4029,7 @@
   {
    "id": "2100000252104",
    "title": "예술인의 기준보수 및 보수액에서 제외하는 필요경비 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4052,7 +4052,7 @@
   {
    "id": "2100000251936",
    "title": "고용노동부 별관 출입·경비·보안 지침",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4075,7 +4075,7 @@
   {
    "id": "2100000252062",
    "title": "플랫폼 사업자 보험사무이행지원금 산정기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4098,7 +4098,7 @@
   {
    "id": "2100000251962",
    "title": "산재보험관리기구지원금 지급기준 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산재보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4121,7 +4121,7 @@
   {
    "id": "2100000251900",
    "title": "고용노동부 방첩업무규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4144,7 +4144,7 @@
   {
    "id": "2100000251782",
    "title": "안전·보건관리전문기관 및 건설재해예방전문지도기관 관리규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4167,7 +4167,7 @@
   {
    "id": "2100000251042",
    "title": "퇴직연금제도 취급실적 제출주기와 제출서식에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4190,7 +4190,7 @@
   {
    "id": "2100000252850",
    "title": "퇴직연금제도 모집인의 교육 등에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4213,7 +4213,7 @@
   {
    "id": "2100000250880",
    "title": "한국고용직업분류",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4236,7 +4236,7 @@
   {
    "id": "2100000250318",
    "title": "사업주자격 인정 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4259,7 +4259,7 @@
   {
    "id": "2100000249862",
    "title": "공무원 근무시간 면제 한도",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4282,7 +4282,7 @@
   {
    "id": "2100000249896",
    "title": "교원 근무시간 면제 한도",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4305,7 +4305,7 @@
   {
    "id": "2100000249572",
    "title": "고용정보시스템 운영 및 보안규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4328,7 +4328,7 @@
   {
    "id": "2100000247580",
    "title": "확정급여형퇴직연금제도의 재정검증결과 통보양식 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4351,7 +4351,7 @@
   {
    "id": "2100000246934",
    "title": "근로감독관 집무규정(산업안전보건)",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4374,7 +4374,7 @@
   {
    "id": "2100000245254",
    "title": "외국인 취업교육기관 지정 및 운영에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4397,7 +4397,7 @@
   {
    "id": "2100000243740",
    "title": "자활급여 수급자가 종사하는 사업",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4420,7 +4420,7 @@
   {
    "id": "2100000243786",
    "title": "진폐건강진단 실시 및 관리규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산재보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4443,7 +4443,7 @@
   {
    "id": "2100000243390",
    "title": "건설공사 안전보건대장의 작성 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4466,7 +4466,7 @@
   {
    "id": "2100000242208",
    "title": "공공기관의 청년고용의무 적용제외에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4489,7 +4489,7 @@
   {
    "id": "2100000241452",
    "title": "공인노무사자격심의·징계위원회 운영규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4512,7 +4512,7 @@
   {
    "id": "2100000242146",
    "title": "외국인근로자 권익보호협의회 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4535,7 +4535,7 @@
   {
    "id": "2100000241896",
    "title": "고용노동부 규제심사위원회 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4558,7 +4558,7 @@
   {
    "id": "2100000241790",
    "title": "(고용노동부) 디지털 증거 수집·분석 및 관리 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4581,7 +4581,7 @@
   {
    "id": "2100000241470",
    "title": "고용노동부 정책홍보업무 관리 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4604,7 +4604,7 @@
   {
    "id": "2100000241468",
    "title": "고용노동부 전문용어 표준화협의회 운영 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4627,7 +4627,7 @@
   {
    "id": "2100000240040",
    "title": "고용보험사업 평가기관 지정 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4650,7 +4650,7 @@
   {
    "id": "2100000239678",
    "title": "고용노동부 개인정보 보호지침",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4673,7 +4673,7 @@
   {
    "id": "2100000238156",
    "title": "퇴직연금사업자 평가에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4696,7 +4696,7 @@
   {
    "id": "2100000237218",
    "title": "고용서비스 우수기관 인증제 운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4719,7 +4719,7 @@
   {
    "id": "2100000237210",
    "title": "(고용노동부) 맞춤형 복지제도 운영규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4742,7 +4742,7 @@
   {
    "id": "2100000237172",
    "title": "(고용노동부) 공익신고 처리 및 신고자 보호 등에 관한 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4765,7 +4765,7 @@
   {
    "id": "2100000237206",
    "title": "부정·비리 신고 및 포상 등에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4788,7 +4788,7 @@
   {
    "id": "2100000237208",
    "title": "(고용노동부) 부패행위 내부신고자 보호 등에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4811,7 +4811,7 @@
   {
    "id": "2100000237054",
    "title": "산업안전·보건표준제정위원회 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4834,7 +4834,7 @@
   {
    "id": "2100000236562",
    "title": "중소기업 직업능력개발 지원사업 실시규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4857,7 +4857,7 @@
   {
    "id": "2100000235596",
    "title": "안전·보건에 관한 업무 수행시간의 기준 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4880,7 +4880,7 @@
   {
    "id": "2100000234550",
    "title": "노사발전재단에 위탁·보조하는 사업 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4903,7 +4903,7 @@
   {
    "id": "2100000232852",
    "title": "고용노동부 민원담당공무원 수당지급 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4926,7 +4926,7 @@
   {
    "id": "2100000234334",
    "title": "고용보험심사관 및 고용보험심사위원회 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4949,7 +4949,7 @@
   {
    "id": "2100000234738",
    "title": "고용노동부 공사감독 업무규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4972,7 +4972,7 @@
   {
    "id": "2100000234734",
    "title": "택시운송업 특별고용지원 업종 지정 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -4995,7 +4995,7 @@
   {
    "id": "2100000234750",
    "title": "고용노동부 관사의 운영 및 관리규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5018,7 +5018,7 @@
   {
    "id": "2100000234732",
    "title": "고용위기지역 지정 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5041,7 +5041,7 @@
   {
    "id": "2100000234610",
    "title": "행정정보공동이용망을 통한 고용민원사무 처리 운영 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5064,7 +5064,7 @@
   {
    "id": "2100000233602",
    "title": "보험사무대행기관의 교육 등에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5087,7 +5087,7 @@
   {
    "id": "2100000233294",
    "title": "국가기술자격 정책심의위원회 운영규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5110,7 +5110,7 @@
   {
    "id": "2100000232806",
    "title": "보호구 안전인증 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5133,7 +5133,7 @@
   {
    "id": "2100000232620",
    "title": "퇴직연금 수수료 부과에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5156,7 +5156,7 @@
   {
    "id": "2100000233848",
    "title": "사전지정운용방법의 승인 요건 및 가입자에 대한 정보제공 사항에 대한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5179,7 +5179,7 @@
   {
    "id": "2100000232090",
    "title": "급여기초임금일액 산정규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5202,7 +5202,7 @@
   {
    "id": "2100000232016",
    "title": "고용노동부 법제업무 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5225,7 +5225,7 @@
   {
    "id": "2100000231602",
    "title": "무급휴업·휴직 고용유지지원금 지급규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5248,7 +5248,7 @@
   {
    "id": "2100000231384",
    "title": "공공기관이 자회사 등과 수의계약을 할 수 있는 고용 기준에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5271,7 +5271,7 @@
   {
    "id": "2100000231342",
    "title": "자회사 운영실태 평가위원회 운영규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5294,7 +5294,7 @@
   {
    "id": "2100000231072",
    "title": "국민임대주택 및 통합공공임대주택 우선공급 대상에 해당하는 비정규직 근로자",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5317,7 +5317,7 @@
   {
    "id": "2100000230218",
    "title": "제조업 등 유해·위험방지계획서 제출·심사·확인에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5340,7 +5340,7 @@
   {
    "id": "2100000229728",
    "title": "산업재해보상 및 진폐예방 관계 법령에 따른 행정처분 및 과태료의 가중처분에 관한 세부 지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "산재보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5363,7 +5363,7 @@
   {
    "id": "2100000229688",
    "title": "고용보험법 및 고용산재보험료징수법에 따른 과태료의 가중처분에 관한 세부 지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "산재보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5386,7 +5386,7 @@
   {
    "id": "2100000229718",
    "title": "무역조정 지원 등에 관한 법률에 따른 과태료의 가중처분에 관한 세부 지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5409,7 +5409,7 @@
   {
    "id": "2100000229788",
    "title": "외국인근로자의 고용 등에 관한 법률에 따른 과태료의 가중처분에 관한 세부지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5432,7 +5432,7 @@
   {
    "id": "2100000229974",
    "title": "채용절차의 공정화에 관한 법률에 따른 과태료의 가중처분에 관한 세부 지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5455,7 +5455,7 @@
   {
    "id": "2100000230004",
    "title": "고용상 연령차별금지 및 고령자고용촉진에 관한 법률에 따른 과태료의 가중처분에 관한 세부 지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5478,7 +5478,7 @@
   {
    "id": "2100000229722",
    "title": "근로기준법 및 공인노무사법에 따른 과태료의 가중처분에 관한 세부 지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5501,7 +5501,7 @@
   {
    "id": "2100000229744",
    "title": "직업능력정책 관련 법령에 따른 과태료의 가중처분에 관한  세부 지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5524,7 +5524,7 @@
   {
    "id": "2100000229726",
    "title": "노동조합 및 노동관계조정법과 노동위원회법에 따른 과태료 가중처분에 관한 세부 지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5547,7 +5547,7 @@
   {
    "id": "2100000229968",
    "title": "장애인고용촉진 및 직업재활법에 따른 과태료의 가중처분에 관한 세부 지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5570,7 +5570,7 @@
   {
    "id": "2100000229714",
    "title": "「청년고용촉진 특별법」에 따른 과태료의 가중처분에 관한 세부 지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5593,7 +5593,7 @@
   {
    "id": "2100000229702",
    "title": "기간제 및 단시간근로자 보호 등에 관한 법률과 파견근로자 보호 등에 관한 법률에 따른 과태료 및 행정처분의 가중처분에 관한 세부 지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5616,7 +5616,7 @@
   {
    "id": "2100000228814",
    "title": "위험기계·기구 안전인증 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5639,7 +5639,7 @@
   {
    "id": "2100000228078",
    "title": "남녀고용평등 업무처리 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5662,7 +5662,7 @@
   {
    "id": "2100000227718",
    "title": "고용노동부 적극행정위원회 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5685,7 +5685,7 @@
   {
    "id": "2100000227252",
    "title": "고용노동부 국제고용노동정책에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5708,7 +5708,7 @@
   {
    "id": "2100000226042",
    "title": "발파 표준안전 작업지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5731,7 +5731,7 @@
   {
    "id": "2100000226004",
    "title": "터널공사 표준안전 작업지침-NATM공법",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5754,7 +5754,7 @@
   {
    "id": "2100000226002",
    "title": "굴착공사 표준안전 작업지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5777,7 +5777,7 @@
   {
    "id": "2100000225714",
    "title": "고용·산재정보통신망 이용에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5800,7 +5800,7 @@
   {
    "id": "2100000223972",
    "title": "(고용노동부) 화학재난 합동방재센터의 설치 및 운영에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5823,7 +5823,7 @@
   {
    "id": "2100000223830",
    "title": "체불 임금등 대지급금 관련업무 지원대상이 되는 퇴직한 근로자의 퇴직 전 월평균보수액",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5846,7 +5846,7 @@
   {
    "id": "2100000225740",
    "title": "산업안전보건 강조기간 설정에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5869,7 +5869,7 @@
   {
    "id": "2100000222744",
    "title": "고용노동부 고객지원실 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5892,7 +5892,7 @@
   {
    "id": "2100000222646",
    "title": "중대산업사고 예방센터 운영규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5915,7 +5915,7 @@
   {
    "id": "2100000220134",
    "title": "고용노동부 자체평가위원회 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5938,7 +5938,7 @@
   {
    "id": "2100000218739",
    "title": "업무위탁기관의 지정 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5961,7 +5961,7 @@
   {
    "id": "2100000217805",
    "title": "지원금 등의 상호조정 비율",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -5984,7 +5984,7 @@
   {
    "id": "2100000218037",
    "title": "공공기관의 장애인 표준사업장 생산품의 구매목표 비율",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6007,7 +6007,7 @@
   {
    "id": "2100000217769",
    "title": "고용보험료 산정범위에 속하는 금품",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6030,7 +6030,7 @@
   {
    "id": "2100000217173",
    "title": "고용노동부 국가정보자료관리세부시행규칙",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6053,7 +6053,7 @@
   {
    "id": "2100000217266",
    "title": "고용노동부 데이터 품질관리 지침",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6076,7 +6076,7 @@
   {
    "id": "2100000217964",
    "title": "자영업자의 고용보험료 산정의 기초가 되는 보수액",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6099,7 +6099,7 @@
   {
    "id": "2100000216935",
    "title": "고령자인재은행 및 중견전문인력 고용지원센터 운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6122,7 +6122,7 @@
   {
    "id": "2100000216842",
    "title": "고용유지 비용의 대부 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6145,7 +6145,7 @@
   {
    "id": "2100000216803",
    "title": "교육훈련시간 승진반영제도(상시학습) 운영지침",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6168,7 +6168,7 @@
   {
    "id": "2100000216237",
    "title": "고용노동부 기록관리기준표",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6191,7 +6191,7 @@
   {
    "id": "2100000216224",
    "title": "적립금운용위원회 구성에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6214,7 +6214,7 @@
   {
    "id": "2100000215557",
    "title": "고용노동부 2030 자문단 설치 및 운영에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6237,7 +6237,7 @@
   {
    "id": "2100000214150",
    "title": "방호장치 자율안전기준 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6260,7 +6260,7 @@
   {
    "id": "2100000214148",
    "title": "안전인증·자율안전확인신고의 절차에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6283,7 +6283,7 @@
   {
    "id": "2100000212836",
    "title": "특수형태근로종사자에 대한 산재보험료 및 보험급여 산정의 기초가 되는 보수액 및 평균임금",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산재보험",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6306,7 +6306,7 @@
   {
    "id": "2100000212504",
    "title": "고용노동부 소송수행 예규",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6329,7 +6329,7 @@
   {
    "id": "2100000211670",
    "title": "(고용노동부) 국유재산 관리 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6352,7 +6352,7 @@
   {
    "id": "2100000211590",
    "title": "고용노동부 공직자의 이해충돌 방지제도 운영지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6375,7 +6375,7 @@
   {
    "id": "2100000211064",
    "title": "고용노동부 고용장려금 운영에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6398,7 +6398,7 @@
   {
    "id": "2100000210590",
    "title": "과거근로기간에 대한 확정급여형퇴직연금제도의 최소적립비율",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6421,7 +6421,7 @@
   {
    "id": "2100000210399",
    "title": "고용노동부 청원심의회 운영 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6444,7 +6444,7 @@
   {
    "id": "2100000210460",
    "title": "근로자 건강증진활동 지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6467,7 +6467,7 @@
   {
    "id": "2100000209200",
    "title": "직업소개 등 업무 처리 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6490,7 +6490,7 @@
   {
    "id": "2100000209342",
    "title": "능력개발비용대부규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6513,7 +6513,7 @@
   {
    "id": "2100000209247",
    "title": "노사관계 전문가 육성사업 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6536,7 +6536,7 @@
   {
    "id": "2100000209275",
    "title": "산업기사 응시자격 인정 및 기능사 필기시험 면제 등에 관한 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6559,7 +6559,7 @@
   {
    "id": "2100000209217",
    "title": "직업능력개발훈련교사의 양성을 위한 훈련시설 또는 훈련과정을 설치·운영할 수 있는 법인·단체",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6582,7 +6582,7 @@
   {
    "id": "2100000209224",
    "title": "직업능력개발훈련 모니터링에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6605,7 +6605,7 @@
   {
    "id": "2100000209303",
    "title": "기능대학 설립 및 공공직업훈련시설 설치 타당성조사 운용 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6628,7 +6628,7 @@
   {
    "id": "2100000209226",
    "title": "직업능력개발 훈련기관 지도·감독에 관한 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6651,7 +6651,7 @@
   {
    "id": "2100000209269",
    "title": "청년취업아카데미 운영 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6674,7 +6674,7 @@
   {
    "id": "2100000209151",
    "title": "고용노동부 정보화업무 운영 및 이용에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6697,7 +6697,7 @@
   {
    "id": "2100000208506",
    "title": "대한민국명장의 직종 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6720,7 +6720,7 @@
   {
    "id": "2100000208344",
    "title": "석면조사 및 안전성 평가 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6743,7 +6743,7 @@
   {
    "id": "2100000207741",
    "title": "일자리 안정자금 사업 운영 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6766,7 +6766,7 @@
   {
    "id": "2100000207932",
    "title": "권리구제업무 대리인 선임 신청을 할 수 있는 사람의 기준이 되는 월평균임금 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6789,7 +6789,7 @@
   {
    "id": "2100000206852",
    "title": "외국인근로자 기숙사 정보 제공에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6812,7 +6812,7 @@
   {
    "id": "2100000206255",
    "title": "(고용노동부) 인적자원개발 우수기관 인증제 운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6835,7 +6835,7 @@
   {
    "id": "2100000206120",
    "title": "국민취업지원제도 지급금 등 지급사무규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6858,7 +6858,7 @@
   {
    "id": "2100000205348",
    "title": "체불 임금등 대지급금 상한액 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6881,7 +6881,7 @@
   {
    "id": "2100000205347",
    "title": "공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6904,7 +6904,7 @@
   {
    "id": "2100000205344",
    "title": "체불 임금등 대지급금 지급대상이 되는 재직 근로자의 임금액 기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6927,7 +6927,7 @@
   {
    "id": "2100000205162",
    "title": "국제고용노동정책협의회 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6950,7 +6950,7 @@
   {
    "id": "2100000202537",
    "title": "고용유지를 위한 노사합의에 대한 지원 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6973,7 +6973,7 @@
   {
    "id": "2100000273412",
    "title": "산재예방요율제 운영에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -6996,7 +6996,7 @@
   {
    "id": "2100000199671",
    "title": "외국인근로자의 책임이 아닌 사업장변경 사유",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7019,7 +7019,7 @@
   {
    "id": "2100000199679",
    "title": "숙련기술 전수 선정 분야별 직종 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7042,7 +7042,7 @@
   {
    "id": "2100000199056",
    "title": "방호장치 안전인증 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7065,7 +7065,7 @@
   {
    "id": "2100000198951",
    "title": "회계업무처리에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7088,7 +7088,7 @@
   {
    "id": "2100000198809",
    "title": "장애인 기능경기 대회 등 운영에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7111,7 +7111,7 @@
   {
    "id": "2100000197515",
    "title": "외국인근로자 임금지급 보증보험의 보증금액 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7134,7 +7134,7 @@
   {
    "id": "2100000195808",
    "title": "퇴직연금제도 수급권의 담보제공 및 퇴직금 중간정산의 사유와 요건, 담보 한도 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7157,7 +7157,7 @@
   {
    "id": "2100000193867",
    "title": "고용노동 사이버안전센터 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7180,7 +7180,7 @@
   {
    "id": "2100000192928",
    "title": "고용노동부 정책연구 관리 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7203,7 +7203,7 @@
   {
    "id": "2100000188698",
    "title": "임금피크제 지원금액등 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7226,7 +7226,7 @@
   {
    "id": "2100000186651",
    "title": "사내·공동근로복지기금 업무처리지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7249,7 +7249,7 @@
   {
    "id": "2100000186126",
    "title": "제1차 금속산업 안전작업지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7272,7 +7272,7 @@
   {
    "id": "2100000186124",
    "title": "운반하역 표준안전 작업지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7295,7 +7295,7 @@
   {
    "id": "2100000186120",
    "title": "감전재해 예방을 위한 기술상의 지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7318,7 +7318,7 @@
   {
    "id": "2100000186074",
    "title": "공작기계 안전기준 일반에 관한 기술상의 지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7341,7 +7341,7 @@
   {
    "id": "2100000186105",
    "title": "근로자 건강진단 관리규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7364,7 +7364,7 @@
   {
    "id": "2100000186108",
    "title": "특수건강진단기관의 정도관리에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7387,7 +7387,7 @@
   {
    "id": "2100000186111",
    "title": "작업환경측정 및 정도관리 등에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7410,7 +7410,7 @@
   {
    "id": "2100000186106",
    "title": "고기압 작업에 관한 기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7433,7 +7433,7 @@
   {
    "id": "2100000186112",
    "title": "사무실 공기관리 지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7456,7 +7456,7 @@
   {
    "id": "2100000186080",
    "title": "위험기계·기구 방호조치 기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7479,7 +7479,7 @@
   {
    "id": "2100000186153",
    "title": "공공행정 등에서 현업업무에 종사하는 사람의 기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7502,7 +7502,7 @@
   {
    "id": "2100000186079",
    "title": "위험기계·기구 자율안전확인 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7525,7 +7525,7 @@
   {
    "id": "2100000186078",
    "title": "보호구 자율안전확인 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7548,7 +7548,7 @@
   {
    "id": "2100000186061",
    "title": "철강업에 있어서 수증기 폭발 및 고열물 접촉위험 방지를 위한 기술상의 지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7571,7 +7571,7 @@
   {
    "id": "2100000186058",
    "title": "화학물질 및 물리적 인자의 노출기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7594,7 +7594,7 @@
   {
    "id": "2100000186063",
    "title": "정전기재해 예방을 위한 기술상의 지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7617,7 +7617,7 @@
   {
    "id": "2100000186062",
    "title": "가스누출감지경보기 설치에 관한 기술상의 지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7640,7 +7640,7 @@
   {
    "id": "2100000186054",
    "title": "외국어로 작성하는 안전보건표지에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7663,7 +7663,7 @@
   {
    "id": "2100000185854",
    "title": "산업안전지도사 및 산업보건지도사 지도 실적으로 인정할 수 있는 기관·단체에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7686,7 +7686,7 @@
   {
    "id": "2100000186039",
    "title": "추락재해방지표준안전작업지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7709,7 +7709,7 @@
   {
    "id": "2100000186047",
    "title": "해체공사표준안전작업지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7732,7 +7732,7 @@
   {
    "id": "2100000186031",
    "title": "가설공사 표준안전 작업지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7755,7 +7755,7 @@
   {
    "id": "2100000186037",
    "title": "철골공사표준안전작업지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7778,7 +7778,7 @@
   {
    "id": "2100000186090",
    "title": "유해·위험방지계획서 자체심사 및 확인업체 지정대상 건설업체 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7801,7 +7801,7 @@
   {
    "id": "2100000186089",
    "title": "건설업 유해·위험방지계획서 중 지도사가 평가·확인 할 수 있는 대상 건설공사의 범위 및 지도사의 요건",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7824,7 +7824,7 @@
   {
    "id": "2100000185794",
    "title": "산업보건의 관리규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7847,7 +7847,7 @@
   {
    "id": "2100000185793",
    "title": "근골격계부담작업의 범위 및 유해요인조사 방법에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7870,7 +7870,7 @@
   {
    "id": "2100000185801",
    "title": "영상표시단말기(VDT) 취급근로자 작업관리지침",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7893,7 +7893,7 @@
   {
    "id": "2100000185797",
    "title": "석면해체·제거업자 종사인력의 교육에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "산업안전",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7916,7 +7916,7 @@
   {
    "id": "2100000185374",
    "title": "퇴직연금제도 모집인의 등록 등에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7939,7 +7939,7 @@
   {
    "id": "2100000184151",
    "title": "고용유지지원금 지원금액 상한액 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7962,7 +7962,7 @@
   {
    "id": "2100000182989",
    "title": "고용노동부 갈등관리 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -7985,7 +7985,7 @@
   {
    "id": "2100000182609",
    "title": "고용허가제 고용업무 대행기관 운영에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8008,7 +8008,7 @@
   {
    "id": "2100000182170",
    "title": "채용절차 공정화 관련 신고사무 처리지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8031,7 +8031,7 @@
   {
    "id": "2100000180819",
    "title": "재량근로의 대상 업무",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8054,7 +8054,7 @@
   {
    "id": "2100000178630",
    "title": "국제기능올림픽대회 한국위원회 및 전국기능경기위원회의 구성 및 운영에 관한 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8077,7 +8077,7 @@
   {
    "id": "2100000177212",
    "title": "최저임금위원회 사용자위원을 추천할 수 있는 단체 지정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8100,7 +8100,7 @@
   {
    "id": "2100000190782",
    "title": "고용노동행정 신산업 지원 및 규제혁신심의회 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8123,7 +8123,7 @@
   {
    "id": "2100000176058",
    "title": "한국폴리텍대학 창원2캠퍼스·영주캠퍼스 공학관 및 기숙사 증·개축 임대형 민간투자사업",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8146,7 +8146,7 @@
   {
    "id": "2100000175124",
    "title": "한국폴리텍대학 대구·구미·진주캠퍼스 임대형 민간투자사업 시설사업기본계획 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8169,7 +8169,7 @@
   {
    "id": "2100000169910",
    "title": "직업정보제공사업 신고업무 처리 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8192,7 +8192,7 @@
   {
    "id": "2100000161689",
    "title": "고용노동부 청렴시민감사관 설치 및 운영에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8215,7 +8215,7 @@
   {
    "id": "2100000161249",
    "title": "고용노동행정 옴부즈만위원회 운영 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8238,7 +8238,7 @@
   {
    "id": "2100000156809",
    "title": "실직자 창업지원사업 운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8261,7 +8261,7 @@
   {
    "id": "2100000133011",
    "title": "임금채권보장제도 사업주부담금 경감기준",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8284,7 +8284,7 @@
   {
    "id": "2100000118064",
    "title": "최저임금법 제5조에 따른 단순노무직종 근로자 지정 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8307,7 +8307,7 @@
   {
    "id": "2100000115838",
    "title": "퇴직연금제도에 관한 전문성이 있다고 인정하는 자",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8330,7 +8330,7 @@
   {
    "id": "2100000112608",
    "title": "준고령자·고령자 우선고용직종",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8353,7 +8353,7 @@
   {
    "id": "2100000109529",
    "title": "한국폴리텍대학 청주캠퍼스·아산캠퍼스 임대형 민간투자사업 시설사업기본계획 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8376,7 +8376,7 @@
   {
    "id": "2100000106753",
    "title": "연예인 국외공급업무 처리지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8399,7 +8399,7 @@
   {
    "id": "2100000106752",
    "title": "국외취업희망자 등록 및 알선규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8422,7 +8422,7 @@
   {
    "id": "2100000093592",
    "title": "명예고용평등감독관 운영규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8445,7 +8445,7 @@
   {
    "id": "2100000081610",
    "title": "국내유료직업소개요금 등 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8468,7 +8468,7 @@
   {
    "id": "2100000081374",
    "title": "주로 하나의 사업자로부터 업무를 의뢰받아 퀵서비스 또는 대리운전업무를 하는 사람의 기준(퀵서비스기사 및 대리운전기사의 전속성 기준)",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8491,7 +8491,7 @@
   {
    "id": "2100000069849",
    "title": "고용노동통계조사 응답사례품 지급·관리 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8514,7 +8514,7 @@
   {
    "id": "2100000055373",
    "title": "청년고용촉진특별위원회 운영규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8537,7 +8537,7 @@
   {
    "id": "2100000046409",
    "title": "과정평가형 자격 지원단의 구성 및 운영에 관한 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8560,7 +8560,7 @@
   {
    "id": "2100000045072",
    "title": "고용노동부 소속책임운영기관운영심의회 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8583,7 +8583,7 @@
   {
    "id": "2100000039020",
    "title": "국외유료직업소개요금등 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8606,7 +8606,7 @@
   {
    "id": "2100000037800",
    "title": "직업소개 등 사업자협회의 공제사업에 관한 규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8629,7 +8629,7 @@
   {
    "id": "2100000036921",
    "title": "국내 근로자공급사업 허가관리 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8652,7 +8652,7 @@
   {
    "id": "2100000035854",
    "title": "사회적기업 재정지원대상이 되는 상법상 회사의 범위",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8675,7 +8675,7 @@
   {
    "id": "2100000035852",
    "title": "사회적기업 육성을 위한 보조금의 교부 및 관리에 관한 사무위임규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8698,7 +8698,7 @@
   {
    "id": "2100000031704",
    "title": "근로자퇴직급여 보장법 제4조제1항 단서 해석기준",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8721,7 +8721,7 @@
   {
    "id": "2100000031705",
    "title": "퇴직의 효력발생시기",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8744,7 +8744,7 @@
   {
    "id": "2100000029602",
    "title": "(고용노동부) 참고인 등 비용지급에 관한 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8767,7 +8767,7 @@
   {
    "id": "2100000029604",
    "title": "공인노무사 자격 취득을 위한 노동행정경력자 연수 규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8790,7 +8790,7 @@
   {
    "id": "2100000029603",
    "title": "평균임금 산정상의 상여금 취급요령",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8813,7 +8813,7 @@
   {
    "id": "2100000029601",
    "title": "근로감독행정발전위원회규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8836,7 +8836,7 @@
   {
    "id": "2100000029605",
    "title": "평균임금산정 특례 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8859,7 +8859,7 @@
   {
    "id": "2100000025542",
    "title": "건설근로자고용개선전문위원회 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8882,7 +8882,7 @@
   {
    "id": "2100000022849",
    "title": "등록취소 등에 따라 퇴직연금사업자가 취하여야 할 사용자 및 가입자 보호조치 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8905,7 +8905,7 @@
   {
    "id": "2100000022846",
    "title": "급여 전액지급 예외사유가 되는 비율고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8928,7 +8928,7 @@
   {
    "id": "2100000152251",
    "title": "(고용노동부) 물품관리규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8951,7 +8951,7 @@
   {
    "id": "2100000152249",
    "title": "고용노동부 회계관계공무원 재정보증 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8974,7 +8974,7 @@
   {
    "id": "2100000015166",
    "title": "임금체불사업주 명단 공개 및 체불자료 제공 관련 업무 처리 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -8997,7 +8997,7 @@
   {
    "id": "2100000009216",
    "title": "한·캐나다 자유무역협정의 노동(제18장)에 대한 진정처리 등에 관한 지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9020,7 +9020,7 @@
   {
    "id": "2200000022888",
    "title": "직업지도관 운영 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9043,7 +9043,7 @@
   {
    "id": "2200000035241",
    "title": "고용노동행정서비스헌장 운영 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9066,7 +9066,7 @@
   {
    "id": "2000000094462",
    "title": "근로시간면제 한도",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "근로기준",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9089,7 +9089,7 @@
   {
    "id": "2000000022678",
    "title": "외국인근로자 관련 사업 비용지원 단체 등의 시설 장비 기준에 관한 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9112,7 +9112,7 @@
   {
    "id": "2000000022225",
    "title": "불법직업소개등 신고 포상금제 운영규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9135,7 +9135,7 @@
   {
    "id": "2000000021030",
    "title": "취업규칙 심사요령",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9158,7 +9158,7 @@
   {
    "id": "2000000080962",
    "title": "국가기술자격 검정시설·장비 구입자금 지원규정",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9181,7 +9181,7 @@
   {
    "id": "2000000021626",
    "title": "고용노동행정기관 지역협의회 운영 규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9204,7 +9204,7 @@
   {
    "id": "2000000019259",
    "title": "국가기술자격의 종목별 관련학과 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "직업능력개발",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9227,7 +9227,7 @@
   {
    "id": "2000000018010",
    "title": "고령자고용연장지원금액 등",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9250,7 +9250,7 @@
   {
    "id": "2000000017591",
    "title": "한미 자유무역협정의 노동(제19장)에 대한 진정처리 등에 관한 지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9273,7 +9273,7 @@
   {
    "id": "2000000017617",
    "title": "고용노동관 업무처리지침",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9296,7 +9296,7 @@
   {
    "id": "2000000017616",
    "title": "고용노동부 공무원의 국제기구 파견에 관한 지침",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9319,7 +9319,7 @@
   {
    "id": "2000000016711",
    "title": "외국인근로자 출국만기보험 또는 신탁의 월적립금액 고시",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9342,7 +9342,7 @@
   {
    "id": "2000000021546",
    "title": "진단수당",
-   "docType": "고용노동부고시",
+   "docType": "고시",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9365,7 +9365,7 @@
   {
    "id": "2000000021646",
    "title": "고용노동부 기록관 운영규정",
-   "docType": "고용노동부훈령",
+   "docType": "훈령",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",
@@ -9388,7 +9388,7 @@
   {
    "id": "2000000011376",
    "title": "직업적성검사업무처리규정",
-   "docType": "고용노동부예규",
+   "docType": "예규",
    "category": "고용·노동정책",
    "categoryAuto": true,
    "issuer": "고용노동부",

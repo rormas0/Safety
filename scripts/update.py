@@ -192,6 +192,28 @@ def category(title):
     return "고용·노동정책"
 
 
+def find_by_title(title):
+    """전체 목록에 없을 때 제목으로 한 번 더 찾는다(목록 색인이 늦게 반영되는 경우 대비)."""
+    try:
+        j = call("lawSearch.do", target="admrul", query=title, nw="1", display="20")
+    except ApiError:
+        return None
+    root = next((v for v in j.values() if isinstance(v, dict)), j)
+    for r in as_list(root.get("admrul")):
+        if isinstance(r, dict) and (r.get("행정규칙명") or "").strip() == title and "고용노동부" in (r.get("소관부처명") or ""):
+            return r
+    return None
+
+
+def kind_of(raw):
+    """'고용노동부고시', '환경부고시,고용노동부고시' → '고시'."""
+    raw = raw or ""
+    for k in ("훈령", "예규", "고시", "지침", "공고"):
+        if k in raw:
+            return k
+    return raw or "행정규칙"
+
+
 def fetch_admrul(log):
     items, page = [], 1
     while page <= 40:
@@ -225,7 +247,9 @@ def update_guides(guides, auto, log):
         if not str(d.get("sourceName", "")).startswith("법제처"):
             continue  # 게시판 수동 등록 자료는 API 대상이 아님
         curated_titles.add(d["title"])
-        r = by_title.get(d["title"])
+        r = by_title.get(d["title"]) or find_by_title(d["title"])
+        if not r and (d.get("effectiveDate") or "") > t:
+            continue  # 아직 시행 전인 규칙은 현행 목록에 없을 수 있다
         if not r and not trust_missing:
             continue  # 목록이 너무 적게 왔으면 '없음'을 믿지 않는다
         if not r:
@@ -256,7 +280,7 @@ def update_guides(guides, auto, log):
         new_auto.append({
             "id": seq,
             "title": title,
-            "docType": KIND.get(r.get("행정규칙종류"), r.get("행정규칙종류") or "행정규칙"),
+            "docType": kind_of(r.get("행정규칙종류")),
             "category": category(title),
             "categoryAuto": True,
             "issuer": "고용노동부",
