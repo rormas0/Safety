@@ -18,7 +18,7 @@
   "kidExplain": "회사가 노동법을 잘 지키는지 살펴보는 공무원을 ‘노동감독관’이라고 해요. 이 규칙은 그 감독관들이 일을 할 때 따라야 하는 ‘업무 설명서’예요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000289538",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "22064"
  },
@@ -35,13 +35,13 @@
   "effectiveDate": "2026-12-08",
   "postedDate": null,
   "status": "현행",
-  "statusNote": "2026-12-20 확인: 법제처 목록에는 아직 이전 판(‘근로감독관 집무규정(산업안전보건)’, 2024-09-06)이 현행으로 남아 있어요. 최신 판은 원문 링크에서 확인하세요.",
+  "statusNote": "2026-12-21 확인: 법제처 목록에는 아직 이전 판(‘근로감독관 집무규정(산업안전보건)’, 2024-09-06)이 현행으로 남아 있어요. 최신 판은 원문 링크에서 확인하세요.",
   "summary": "산업안전보건법, 중대재해처벌법(중대시민재해 제외), 산재보험법 일부, 진폐법의 집행을 맡은 중앙노동감독관의 직무에 관한 사항을 정한 훈령입니다.",
   "summaryBasis": "원문 제1조(목적) 조항을 바탕으로 작성",
   "kidExplain": "일터에서 사람이 다치지 않도록 안전 규칙을 지키는지 확인하는 감독관이 있어요. 이 규칙은 그 감독관들이 어떻게 일해야 하는지 정한 설명서예요. 이번에 처음부터 새로 고쳐 썼어요(전부개정).",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000289394",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "22072"
  },
@@ -64,7 +64,7 @@
   "kidExplain": "일터에 다칠 만한 것이 있는지 미리 찾아보고(예: 미끄러운 바닥), 위험을 줄이는 방법을 정하는 걸 ‘위험성평가’라고 해요. 이 고시는 회사가 그걸 언제, 어떤 순서로 하면 되는지 알려 줘요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000288038",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "2052906"
  },
@@ -87,7 +87,7 @@
   "kidExplain": "회사가 일터를 더 안전하게 고치려면 돈이 들어요. 나라가 그 돈을 빌려주거나 일부 도와주는 사업이 있는데, 이 규칙은 그 도움을 어떻게 주는지 정해요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000286788",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "22334"
  },
@@ -110,7 +110,7 @@
   "kidExplain": "회사가 직원들에게 새로운 기술을 가르치는 교육을 하면, 나라가 교육비 일부를 도와줄 수 있어요. 이 규칙은 어떤 교육을 인정하고 어떻게 도와주는지 정해요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000286850",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "2003398"
  },
@@ -133,7 +133,7 @@
   "kidExplain": "고용보험 돈을 거짓으로 받아 가는 등 법을 어기는 일을 조사하는 공무원이 있어요. 이 규칙은 그 조사를 어떻게 해야 하는지 정한 설명서예요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000285704",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "62378"
  },
@@ -156,7 +156,7 @@
   "kidExplain": "장애가 있는 사람도 원하는 일을 배울 수 있도록 나라가 직업 훈련을 도와줘요. 이 규칙은 그 도움을 어떻게 주는지 정해요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000284596",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "22355"
  },
@@ -179,7 +179,7 @@
   "kidExplain": "일한 대가로 받는 돈(임금)은 이 금액보다 적으면 안 된다고 나라가 정한 ‘최소한의 금액’이 최저임금이에요. 이 고시는 2027년에 쓰일 최저임금을 알려 줘요. 정확한 금액은 원문 첨부파일에서 확인해요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000283564",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "2002374"
  },
@@ -202,7 +202,7 @@
   "kidExplain": "2026년에 쓰이는 최저임금을 알려 주는 고시예요. 2027년 1월 1일부터는 2027년 고시가 쓰일 예정이에요. 금액은 원문 첨부파일에서 확인해요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000262710",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "2002374"
  },
@@ -225,7 +225,7 @@
   "kidExplain": "직업 훈련을 하는 학원이나 기관이 제대로 잘 가르치는지 점검하는 방법을 정한 규칙이에요. 학교 성적표처럼 훈련 기관도 평가를 받아요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000283242",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "56187"
  },
@@ -248,7 +248,7 @@
   "kidExplain": "월급을 제때 못 받는 일(임금 체불)을 줄이려고, 감독하는 공무원들이 팀을 짜서 함께 일하는 방법을 정한 규칙이에요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000276744",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "96596"
  },
@@ -271,7 +271,7 @@
   "kidExplain": "직업 훈련을 가르치는 선생님이 되려면 어떤 자격이 필요한지 정한 고시예요. 자세한 기준은 원문에서 확인해요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000278426",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "42548"
  },
@@ -294,7 +294,7 @@
   "kidExplain": "일하다 다치거나 병에 걸리면 치료비를 산재보험에서 내 줘요(요양급여). 이 고시는 그 치료비를 어떻게 계산하는지 정해요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271506",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "22267"
  },
@@ -317,7 +317,7 @@
   "kidExplain": "산재보험에서 돈을 줄 때 기준이 되는 금액의 가장 높은 선과 가장 낮은 선을 정한 고시예요. 금액은 원문에서 확인해요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271500",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "22271"
  },
@@ -340,7 +340,7 @@
   "kidExplain": "일하다 크게 다쳐서 누군가 옆에서 돌봐 줘야 할 때, 그 돌봄 비용(간병급여)을 어떤 기준으로 주는지 정한 고시예요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271404",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "22268"
  },
@@ -363,7 +363,7 @@
   "kidExplain": "회사는 직원이 일하다 다쳤을 때를 대비해 산재보험료를 내요. 일이 얼마나 위험한지에 따라 내는 비율이 달라서, 업종별 비율을 정해 둔 고시예요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271450",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "2036726"
  },
@@ -386,7 +386,7 @@
   "kidExplain": "건설업에서 보험료 등을 계산할 때 쓰는 ‘한 달 평균 보수’ 금액을 알려 주는 고시예요. 금액은 원문에서 확인해요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271536",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "2036035"
  },
@@ -409,7 +409,7 @@
   "kidExplain": "회사가 보험료를 빠짐없이 다 냈는지 증명하는 서류가 필요할 때가 있어요. 이 고시는 누가 그 증명이 필요 없는지, 어떻게 증명하는지 정해요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271560",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "85990"
  },
@@ -432,7 +432,7 @@
   "kidExplain": "예술인이나 배달·대리운전처럼 일을 맡아서 하는 사람들도 고용보험에 들 수 있어요. 이 고시는 그 사람들이 내는 고용보험료의 최고 한도를 정해요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271554",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "78111"
  },
@@ -455,7 +455,7 @@
   "kidExplain": "월급을 여러 번 주지 않은 사장님을 ‘상습체불사업주’로 정하는 방법과, 그 기록을 어떻게 알리는지 정한 규칙이에요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000265884",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "94303"
  },
@@ -478,7 +478,7 @@
   "kidExplain": "월급을 못 받아서 생활이 힘든 사람에게 나라가 생활비를 빌려주는 제도가 있어요. 이 고시는 그 돈을 어떻게 빌려주는지 정해요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000262668",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "77800"
  },
@@ -501,7 +501,7 @@
   "kidExplain": "학생이 회사에 가서 일을 배우는 ‘현장실습’ 중에 다치면 산재보험으로 도움을 받을 수 있어요. 이 고시는 어떤 실습생이 해당되는지 정해요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000243830",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "2077131"
  },
@@ -524,7 +524,7 @@
   "kidExplain": "건설 회사가 사고를 막으려고 얼마나 노력했는지 점수를 매기는 기준이에요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000228660",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "2070551"
  },
@@ -547,7 +547,7 @@
   "kidExplain": "일터에서 쓰는 화학물질이 몸에 얼마나 해로운지 나라가 조사하는 방법을 정한 규칙이에요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000217673",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "41217"
  },
@@ -570,7 +570,7 @@
   "kidExplain": "일터에서 일어난 사고를 빠짐없이 기록하고 숫자로 정리하는 방법을 정한 규칙이에요. 그래야 어디가 위험한지 알 수 있거든요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000211191",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "34934"
  },
@@ -593,7 +593,7 @@
   "kidExplain": "고용보험에서 나가는 여러 가지 돈(실업급여, 지원금 등)을 공무원이 어떤 순서로 처리해서 주는지 정한 규칙이에요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000209194",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "22118"
  },
@@ -616,7 +616,7 @@
   "kidExplain": "공장 기계에 달린 전기 장치 때문에 감전 같은 사고가 나지 않도록, 기계를 어떻게 만들고 관리하면 좋은지 알려 주는 기술 안내예요.",
   "sourceName": "법제처 국가법령정보센터 (행정규칙)",
   "sourceUrl": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000186125",
-  "collectedAt": "2026-12-20",
+  "collectedAt": "2026-12-21",
   "method": "법제처 Open API 자동 확인",
   "ruleId": "34917"
  },
